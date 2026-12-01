@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003d30">
+  <meta name="description" content="منصة BrightNest للقراءة العربية: مساحة قراءة تحفظ التقدم على هذا الجهاز.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <noscript><style>#loader { display: none; }</style></noscript>
+  <title>BrightNest — العربية</title>
+</head>
+<body>
+  <div id="loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-container">
+      <img class="loader-logo" src="./assets/brand-logo.png" alt="" width="840" height="220" decoding="async">
+      <p class="loader-text">جارٍ التحميل…</p>
+      <div class="loader-track"><div class="loader-track-bar"></div></div>
+      <div class="loader-dot"></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="BrightNest، الصفحة الرئيسية">
+        <img class="brand-emblem" src="./assets/brand-emblem.png" alt="" width="400" height="400" decoding="async">
+        <span class="brand-mark">BrightNest <small>العربية</small></span>
+      </a>
+      <a class="previous-link" href="../index.html">الصفحة الرئيسية</a>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <div id="notice" class="notice" role="alert" tabindex="-1" hidden></div>
+    <div id="preview-banner" class="notice preview-banner" hidden>
+      <strong>نسخة تجريبية للاستكشاف</strong>
+      <span>المحتوى والصوت قيد المراجعة؛ يُحفظ التقدم على هذا الجهاز فقط.</span>
+      <span id="preview-cache-status" role="status"></span>
+      <details>
+        <summary>مزيد من المعلومات</summary>
+        <p lang="en" dir="ltr">Exploration build: content and speech are still under review; progress stays on this device.</p>
+      </details>
+    </div>
+    <p id="loading" role="status">جارٍ تجهيز المساحة على هذا الجهاز…</p>
+    <section id="preview-recovery" class="card" aria-labelledby="preview-recovery-title" hidden>
+      <h2 id="preview-recovery-title">استعادة المحتوى</h2>
+      <p>تعذر التحقق من نسخة المعاينة المحفوظة. يمكن تنزيل نسخة جديدة دون حذف السابقة،
+        أو فتح النسخة القديمة غير المتحقق منها إن كانت متاحة.</p>
+      <a id="preview-recover-network" class="button secondary" href="./index.html?snapshot=recover-network">
+        استعادة المعاينة عبر الإنترنت
+      </a>
+      <a id="preview-recover-legacy" class="button secondary" href="./index.html?snapshot=legacy-cache" hidden>
+        فتح النسخة القديمة غير المتحقق منها
+      </a>
+    </section>
+    <noscript><p class="notice">يتطلب التطبيق تشغيل JavaScript على هذا الجهاز.</p></noscript>
+
+    <div id="app" hidden>
+      <section id="profiles-page" aria-labelledby="profiles-title">
+        <div class="intro">
+          <p class="eyebrow">نقرأ خطوة بخطوة</p>
+          <h1 id="profiles-title">مرحبًا بك في رحلة القراءة</h1>
+          <p>اختر ملفًا على هذا الجهاز، أو أنشئ ملفًا جديدًا. تبقى بيانات التقدم هنا ولا تُرسل إلى أي خادم.</p>
+        </div>
+        <div class="card">
+          <h2>ملفات المتعلمين</h2>
+          <p id="empty-profiles">لا توجد ملفات بعد.</p>
+          <ul id="profiles-list" class="profile-list"></ul>
+          <form id="create-profile-form">
+            <label for="new-profile-name">اسم الطفل (اختياري)</label>
+            <input id="new-profile-name" name="displayName" type="text" maxlength="80"
+              autocomplete="off" dir="auto" aria-describedby="profile-name-help">
+            <p id="profile-name-help" class="hint">إذا تركت الاسم فارغًا، سنستخدم اسمًا مثل Child 1.</p>
+            <button id="create-profile" type="submit">إنشاء ملف محلي</button>
+          </form>
+          <div class="actions">
+            <label id="restore-label" class="button secondary" for="restore-file">استعادة نسخة ملف</label>
+            <input id="restore-file" class="file-input" type="file" accept="application/json,.json">
+          </div>
+          <p id="restore-hint" class="hint">يمكن استعادة ملف إذا كانت إصدارات المحتوى نفسها مثبتة ولم يكن الملف موجودًا بالفعل.</p>
+        </div>
+      </section>
+
+      <section id="workspace" aria-labelledby="workspace-title" hidden>
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow">على هذا الجهاز فقط</p>
+            <h1 id="workspace-title" tabindex="-1">مساحة المتعلم</h1>
+            <p id="selected-profile" dir="auto"></p>
+            <details class="profile-editor">
+              <summary>تغيير اسم الطفل</summary>
+              <form id="rename-profile-form">
+                <label for="profile-display-name">اسم الطفل</label>
+                <div class="actions">
+                  <input id="profile-display-name" name="displayName" type="text" maxlength="80"
+                    autocomplete="off" dir="auto">
+                  <button class="secondary" type="submit">حفظ الاسم</button>
+                </div>
+                <p id="profile-name-status" role="status"></p>
+              </form>
+            </details>
+          </div>
+          <button id="switch-profile" class="secondary" type="button">تغيير الملف</button>
+        </div>
+        <nav class="tabs" aria-label="أقسام مساحة المتعلم">
+          <button type="button" data-page="home" aria-current="page">الرئيسية</button>
+          <button type="button" data-page="play">نلعب</button>
+          <button type="button" data-page="pictures">صور وكلمات</button>
+          <button type="button" data-page="dashboard">للأسرة</button>
+          <button type="button" data-page="settings">الإعدادات والبيانات</button>
+        </nav>
+
+        <section id="home-page" class="page" aria-labelledby="home-title">
+          <div class="home-intro">
+            <p class="eyebrow">نتعلم ونلعب معًا</p>
+            <h2 id="home-title" tabindex="-1">ماذا نختار اليوم؟</h2>
+            <p id="content-status" role="status">جارٍ التحقق من المحتوى…</p>
+          </div>
+
+          <div id="home-choices" class="home-choices" role="group" aria-label="اختر ما تريد فعله">
+            <a id="choose-play" class="choice-card choice-play" href="./quick-preview.html">
+              <span class="choice-mark" aria-hidden="true">أ</span>
+              <span class="choice-copy">
+                <strong>نلعب</strong>
+                <span>لعبة الحروف والمقاطع والكلمات</span>
+                <small>لعب حر · بلا حفظ للتقدم</small>
+              </span>
+            </a>
+            <a id="choose-pictures" class="choice-card choice-pictures" href="./picture-game.html">
+              <span class="choice-icon pictogram" aria-hidden="true">🖼️</span>
+              <span class="choice-copy">
+                <strong>صور وكلمات</strong>
+                <span>طابق الصورة مع الكلمة — لعبة حرة بلا حفظ</span>
+              </span>
+            </a>
+            <button id="choose-letters" class="choice-card choice-letters" type="button"
+              aria-controls="activity-chooser" aria-expanded="false">
+              <span class="choice-mark" aria-hidden="true">ب</span>
+              <span class="choice-copy"><strong>نتعلم الحروف</strong><span>اختر حرفًا واستكشفه مع طفلك</span></span>
+            </button>
+            <button id="choose-decoding" class="choice-card choice-decoding" type="button"
+              aria-controls="activity-chooser" aria-expanded="false">
+              <span class="choice-mark" aria-hidden="true">مَ</span>
+              <span class="choice-copy">
+                <strong>نقرأ المقاطع والكلمات</strong>
+                <span>نستكشف دون تقييم، بالترتيب الذي نختاره</span>
+              </span>
+            </button>
+            <button id="choose-reading" class="choice-card choice-reading" type="button"
+              aria-controls="activity-chooser" aria-expanded="false">
+              <span class="choice-mark" aria-hidden="true">📖</span>
+              <span class="choice-copy">
+                <strong>نقرأ حكاية</strong>
+                <span>نستكشف قصة أو جملة معًا دون تقييم</span>
+              </span>
+            </button>
+            <button id="choose-review" class="choice-card choice-review" type="button"
+              aria-controls="review-panel" aria-expanded="false">
+              <span class="choice-mark" aria-hidden="true">↺</span>
+              <span class="choice-copy"><strong>نراجع</strong><span>مراجعة مستحقة أو تدريب من جديد</span></span>
+            </button>
+            <button id="choose-free" class="choice-card choice-free" type="button"
+              aria-controls="activity-chooser" aria-expanded="false">
+              <span class="choice-mark" aria-hidden="true">✦</span>
+              <span class="choice-copy"><strong>نختار بحرية</strong><span>أي مهارة، دون التقيد بالترتيب</span></span>
+            </button>
+          </div>
+
+          <section id="review-panel" class="card choice-panel" aria-labelledby="review-panel-title" hidden>
+            <button class="secondary home-back" type="button">العودة للاختيارات</button>
+            <h3 id="review-panel-title" tabindex="-1">نراجع معًا</h3>
+            <p id="review-status" role="status"></p>
+            <ul id="due-review-list" class="activity-list"></ul>
+            <p>يمكن أيضًا تكرار أي تدريب بحرية، بلا تقييم أو تسجيله كمراجعة مجدولة.</p>
+            <button id="repeat-free" type="button">اختر تدريبًا حرًا</button>
+          </section>
+
+          <section id="activity-chooser" class="card choice-panel" aria-labelledby="chooser-title" hidden>
+            <button id="chooser-back" class="secondary home-back" type="button">العودة للاختيارات</button>
+            <button id="return-to-skill" class="secondary" type="button" hidden>العودة إلى الاختيار السابق</button>
+            <h3 id="chooser-title" tabindex="-1">اختر نشاطًا</h3>
+            <p id="chooser-description"></p>
+            <div id="preview-skill-control" hidden>
+              <div id="preview-category-control">
+                <label for="preview-category">ماذا نريد أن نستكشف؟</label>
+                <select id="preview-category"></select>
+              </div>
+              <label for="preview-skill">اختر المهارة</label>
+              <select id="preview-skill" dir="auto" aria-describedby="skill-choice-help"></select>
+              <p id="skill-choice-help" class="hint">يمكنك اختيار أي مهارة من المجموعة؛ الترتيب مجرد اقتراح.</p>
+            </div>
+            <label id="free-practice-control" class="free-choice" hidden>
+              <input id="free-practice" type="checkbox" checked aria-describedby="free-practice-help">
+              <span>استكشاف حر بلا تقييم، مع تخطي ترتيب التدريب</span>
+            </label>
+            <p id="free-practice-help" class="hint" hidden>
+              الاستكشاف الحر لا يُثبت الإتقان. تبقى شروط التحقق والمراجعة المجدولة كما هي.
+            </p>
+            <div id="recommendations" aria-label="اقتراحات اختيارية"></div>
+            <p id="activity-empty" role="status" hidden></p>
+            <ul id="activity-list" class="activity-list"></ul>
+            <details id="checks-disclosure" hidden>
+              <summary>للأهل: التحقق والمراجعة المجدولة</summary>
+              <p class="hint">التحقق يقيس التقدم بشروط محددة؛ المراجعة المجدولة تتبع الأدلة وموعدها، وليست مجرد تدريب.</p>
+              <ul id="checks-list" class="activity-list"></ul>
+            </details>
+          </section>
+        </section>
+
+        <section id="activity-page" class="page" aria-labelledby="activity-title" hidden>
+          <div class="card">
+            <h2 id="activity-title" tabindex="-1" dir="auto">نشاط القراءة</h2>
+            <p id="activity-mode-description" class="hint"></p>
+            <p id="activity-progress" role="status"></p>
+            <div id="activity-prompt"></div>
+            <div id="activity-reader"></div>
+            <p id="activity-media-missing" class="notice" role="status" hidden>
+              عرض الصورة أو صفحة الكتاب غير متاح لهذا العنصر بعد. ارجع واختر نشاطًا آخر.
+            </p>
+            <div id="activity-options" class="actions" role="group" aria-label="خيارات الإجابة"></div>
+            <p id="activity-feedback" role="status" aria-live="polite"></p>
+            <div class="actions">
+              <button id="activity-audio" class="secondary" type="button" hidden>الاستماع بعد الإجابة</button>
+              <button id="activity-stop-audio" class="secondary" type="button" hidden>إيقاف الصوت</button>
+              <button id="activity-highlight" class="secondary" type="button" hidden>إظهار المقطع التالي</button>
+              <button id="activity-next" type="button" hidden>متابعة</button>
+              <button id="activity-leave" class="secondary" type="button" aria-keyshortcuts="Escape">العودة للرئيسية (Esc)</button>
+            </div>
+            <p id="activity-audio-status" role="status"></p>
+          </div>
+        </section>
+
+        <section id="play-page" class="page game-page" aria-labelledby="play-title" hidden>
+          <div class="card">
+            <h2 id="play-title" tabindex="-1">نلعب</h2>
+            <p class="hint">لعبة حرة من مسودة غير مراجعة: لا تحفظ التقدم ولا تُثبت الإتقان.</p>
+            <p id="play-status" role="status"></p>
+            <div id="play-embed"></div>
+          </div>
+        </section>
+
+        <section id="pictures-page" class="page game-page" aria-labelledby="pictures-title" hidden>
+          <div class="card">
+            <h2 id="pictures-title" tabindex="-1">صور وكلمات</h2>
+            <p class="hint">لعبة حرة من مسودة غير مراجعة: لا تحفظ التقدم ولا تُثبت الإتقان.</p>
+            <p id="pictures-status" role="status"></p>
+            <div id="pictures-embed"></div>
+          </div>
+        </section>
+
+        <section id="dashboard-page" class="page" aria-labelledby="dashboard-title" hidden>
+          <div class="card">
+            <h2 id="dashboard-title">ملخص الأسرة</h2>
+            <p>يعرض هذا الملخص الأدلة المحفوظة محليًا، وليس تشخيصًا أو مقارنة بمتعلمين آخرين.</p>
+            <div id="dashboard-summary" role="status"></div>
+          </div>
+        </section>
+
+        <section id="settings-page" class="page" aria-labelledby="settings-title" hidden>
+          <div class="card">
+            <h2 id="settings-title">الإعدادات وإمكانية الوصول</h2>
+            <form id="settings-form">
+              <label for="text-scale">حجم النص</label>
+              <select id="text-scale" name="textScale">
+                <option value="1">عادي</option>
+                <option value="1.25">أكبر قليلًا</option>
+                <option value="1.5">كبير</option>
+                <option value="2">كبير جدًا</option>
+              </select>
+              <label class="check"><input name="highContrast" type="checkbox"> تباين مرتفع</label>
+              <label class="check"><input name="reducedMotion" type="checkbox"> تقليل الحركة</label>
+              <label class="check"><input name="audioEnabled" type="checkbox"> السماح بالصوت عند توفره</label>
+              <label for="voice-id">الصوت المفضل على هذا الجهاز</label>
+              <select id="voice-id" name="voiceId" aria-describedby="voice-help voice-status">
+                <option value="">تلقائي (صوت مراجع عند توفره)</option>
+              </select>
+              <p id="voice-help" class="hint">تُعرض الأصوات العربية المحلية فقط. يُستخدم الصوت بعد مراجعته لهذا المحتوى، وإلا فقد يُستخدم تسجيل معتمد.</p>
+              <p id="voice-status" role="status"></p>
+              <button type="submit">حفظ الإعدادات</button>
+            </form>
+            <p id="settings-message" role="status"></p>
+          </div>
+          <div class="card">
+            <h2>البيانات المحلية</h2>
+            <p id="backup-description">تتضمن النسخة ملف المتعلم وسجلاته والمراجع المشتركة للمحتوى، ولا تتضمن ملفات المتعلمين الآخرين.</p>
+            <div class="actions">
+              <button id="export-profile" class="secondary" type="button">تنزيل نسخة احتياطية</button>
+              <button id="delete-profile" class="danger" type="button">حذف هذا الملف</button>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="shell footer">
+    <p id="network-status" role="status"></p>
+    <p id="offline-status" role="status">جارٍ التحقق من إمكانية العمل دون اتصال…</p>
+    <button id="install-app" class="secondary" type="button" hidden>تثبيت التطبيق</button>
+  </footer>
+
+  <dialog id="delete-dialog" aria-labelledby="delete-title">
+    <form method="dialog">
+      <h2 id="delete-title">حذف الملف المحلي؟</h2>
+      <p>سيُحذف تقدم هذا الملف من هذا الجهاز فقط. لن تتأثر الملفات الأخرى أو بيانات الألعاب الحالية.</p>
+      <div class="actions">
+        <button class="secondary" value="cancel">إلغاء</button>
+        <button class="danger" value="confirm">حذف الملف</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script>
+    (() => {
+      const loader = document.getElementById('loader');
+      const app = document.getElementById('app');
+      if (!loader || !app) return;
+      const hide = () => {
+        if (loader.hidden) return;
+        loader.classList.add('is-leaving');
+        setTimeout(() => { loader.hidden = true; }, 350);
+      };
+      // The app reveals #app once it is ready; keep the loader until then.
+      new MutationObserver((records, observer) => {
+        if (!app.hidden) { observer.disconnect(); hide(); }
+      }).observe(app, { attributes: true, attributeFilter: ['hidden'] });
+      // Never trap the page behind the loader if startup stalls or reports an error.
+      window.addEventListener('load', () => setTimeout(hide, 15000));
+    })();
+  </script>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

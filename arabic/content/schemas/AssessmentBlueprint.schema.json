@@ -1,0 +1,1417 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arabic-reading.invalid/v2/content/schemas/AssessmentBlueprint.schema.json",
+  "title": "AssessmentBlueprint",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "languagePackId",
+    "primarySkill",
+    "construct",
+    "prerequisiteSkillIds",
+    "datasetIds",
+    "rubricId",
+    "rubricVersion",
+    "responseMode",
+    "itemCount",
+    "featureRequirements",
+    "hintPolicy",
+    "allowedStimuli",
+    "items",
+    "review"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "languagePackId": {
+      "const": "ar"
+    },
+    "primarySkill": {
+      "$ref": "#/$defs/ref"
+    },
+    "construct": {
+      "enum": [
+        "print-awareness",
+        "recognition",
+        "sound-mapping",
+        "decoding",
+        "connected-reading",
+        "fluency",
+        "reading-comprehension",
+        "listening-comprehension"
+      ]
+    },
+    "rubricId": {
+      "$ref": "#/$defs/id"
+    },
+    "rubricVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "responseMode": {
+      "enum": [
+        "choice",
+        "adult-observed"
+      ]
+    },
+    "itemCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "featureRequirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "feature",
+          "minCount"
+        ]
+      }
+    },
+    "hintPolicy": {
+      "const": "no-answer-cues-before-response"
+    },
+    "allowedStimuli": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "text",
+          "image",
+          "audio"
+        ]
+      },
+      "minItems": 1
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assessmentItem"
+      },
+      "minItems": 1
+    },
+    "review": {
+      "$ref": "#/$defs/definitionReview"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9.:_-]*$"
+    },
+    "ref": {
+      "type": "object",
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "idArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "nfcText": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "reviewDecision": {
+      "type": "object",
+      "required": [
+        "status",
+        "contentVersion"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction",
+            "not-applicable"
+          ]
+        },
+        "contentVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "definitionReview": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction"
+          ]
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "spelling",
+        "vocalization",
+        "grammar",
+        "ageSuitability",
+        "decodability",
+        "illustration",
+        "pronunciation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "spelling": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "vocalization": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "grammar": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "ageSuitability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "decodability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "illustration": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "pronunciation": {
+          "$ref": "#/$defs/reviewDecision"
+        }
+      }
+    },
+    "agnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skillType",
+        "construct",
+        "difficulty",
+        "contentType",
+        "assessmentType",
+        "prerequisites"
+      ],
+      "properties": {
+        "skillType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "construct": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difficulty": {
+          "type": "object",
+          "required": [
+            "tier",
+            "band",
+            "units"
+          ],
+          "properties": {
+            "tier": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 13
+            },
+            "band": {
+              "enum": [
+                "beginner",
+                "intermediate",
+                "advanced"
+              ]
+            },
+            "units": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "contentType": {
+          "enum": [
+            "symbol",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "passage",
+            "question",
+            "print-sample"
+          ]
+        },
+        "assessmentType": {
+          "enum": [
+            "selected-response",
+            "adult-observed",
+            "not-assessed"
+          ]
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^concept\\."
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "authoringCore": {
+      "type": "object",
+      "required": [
+        "lifecycleStatus",
+        "createdAt",
+        "contentHash",
+        "role",
+        "level",
+        "decodingRequirements",
+        "agnostic",
+        "requiredActions",
+        "audit"
+      ],
+      "properties": {
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "generated",
+            "reviewed",
+            "approved",
+            "published",
+            "deprecated"
+          ]
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "role": {
+          "enum": [
+            "stimulus",
+            "reading"
+          ]
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 13
+        },
+        "decodingRequirements": {
+          "$ref": "#/$defs/idArray"
+        },
+        "applicableReviewDimensions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "spelling",
+              "vocalization",
+              "grammar",
+              "ageSuitability",
+              "decodability",
+              "illustration",
+              "pronunciation"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "agnostic": {
+          "$ref": "#/$defs/agnostic"
+        },
+        "requiredActions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "audit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "action",
+              "actor",
+              "at"
+            ]
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "contentItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "kind",
+        "languagePackId",
+        "languagePackVersion",
+        "displayText",
+        "exactGraphemes",
+        "skillIds",
+        "datasetIds",
+        "theme",
+        "features",
+        "prerequisiteSkillIds",
+        "mediaIds",
+        "source",
+        "review",
+        "authoring"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "letter",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "story",
+            "question",
+            "print-example"
+          ]
+        },
+        "languagePackId": {
+          "const": "ar"
+        },
+        "languagePackVersion": {
+          "const": 1
+        },
+        "displayText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocalizedText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "pronunciationText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "exactGraphemes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "skillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "datasetIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "theme": {
+          "enum": [
+            "family",
+            "home",
+            "school",
+            "food",
+            "animals",
+            "nature",
+            "daily-life"
+          ]
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisiteSkillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "mediaIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "authorId",
+            "provenance"
+          ],
+          "properties": {
+            "authorId": {
+              "$ref": "#/$defs/id"
+            },
+            "provenance": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceRevision": {
+              "type": "string"
+            }
+          }
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "authoring": {
+          "$ref": "#/$defs/authoringCore"
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "required": [
+        "surface",
+        "start",
+        "end",
+        "ref"
+      ],
+      "properties": {
+        "surface": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "textAuthoring": {
+      "type": "object",
+      "required": [
+        "text",
+        "vocabularyIds",
+        "tokens",
+        "comprehensionHooks"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocabularyIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          },
+          "minItems": 1
+        },
+        "comprehensionHooks": {
+          "$ref": "#/$defs/idArray"
+        }
+      }
+    },
+    "assessmentItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content",
+        "prompt",
+        "optionIds",
+        "correctOptionIds",
+        "stimulus",
+        "featureTags"
+      ],
+      "properties": {
+        "content": {
+          "$ref": "#/$defs/ref"
+        },
+        "prompt": {
+          "$ref": "#/$defs/ref"
+        },
+        "optionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "correctOptionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "stimulus": {
+          "enum": [
+            "text",
+            "image",
+            "audio"
+          ]
+        },
+        "featureTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "ar.assessment.print.text-vs-picture.check",
+      "version": 1,
+      "languagePackId": "ar",
+      "primarySkill": {
+        "id": "ar.print.text-vs-picture",
+        "version": 1
+      },
+      "construct": "print-awareness",
+      "prerequisiteSkillIds": [],
+      "datasetIds": [
+        "ar.dataset.l0.print-samples"
+      ],
+      "rubricId": "ar.rubric.print-awareness",
+      "rubricVersion": 1,
+      "responseMode": "adult-observed",
+      "itemCount": 10,
+      "featureRequirements": [
+        {
+          "feature": "target:text",
+          "minCount": 3
+        },
+        {
+          "feature": "target:picture",
+          "minCount": 3
+        }
+      ],
+      "hintPolicy": "no-answer-cues-before-response",
+      "allowedStimuli": [
+        "text"
+      ],
+      "items": [
+        {
+          "content": {
+            "id": "ar.print.page.market-trip",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.washing-car",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.sami-ball",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.maryam-draws",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.little-chick",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.my-school",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.yusuf-school",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.little-bird",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.apple-snack",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.train-ride",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.rainy-day",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.rain-plants",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.beach-day",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.fishing-boat",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.the-gift",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.polite-boy",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.the-river",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.layla-cat",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.little-ant",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-text",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:text"
+          ]
+        },
+        {
+          "content": {
+            "id": "ar.print.page.new-shoes",
+            "version": 1
+          },
+          "prompt": {
+            "id": "ar.prompt.print.find-picture",
+            "version": 1
+          },
+          "optionIds": [],
+          "correctOptionIds": [],
+          "stimulus": "text",
+          "featureTags": [
+            "target:picture"
+          ]
+        }
+      ],
+      "review": {
+        "status": "pending"
+      },
+      "authoring": {
+        "lifecycleStatus": "generated",
+        "createdAt": "2026-11-30T00:00:00.000Z",
+        "author": "ar-content-factory",
+        "composition": {
+          "sets": [
+            {
+              "setId": "A1",
+              "contentIds": [
+                "ar.print.page.market-trip",
+                "ar.print.page.washing-car",
+                "ar.print.page.sami-ball",
+                "ar.print.page.maryam-draws",
+                "ar.print.page.little-chick",
+                "ar.print.page.my-school",
+                "ar.print.page.yusuf-school",
+                "ar.print.page.little-bird",
+                "ar.print.page.apple-snack",
+                "ar.print.page.train-ride"
+              ]
+            },
+            {
+              "setId": "A2",
+              "contentIds": [
+                "ar.print.page.rainy-day",
+                "ar.print.page.rain-plants",
+                "ar.print.page.beach-day",
+                "ar.print.page.fishing-boat",
+                "ar.print.page.the-gift",
+                "ar.print.page.polite-boy",
+                "ar.print.page.the-river",
+                "ar.print.page.layla-cat",
+                "ar.print.page.little-ant",
+                "ar.print.page.new-shoes"
+              ]
+            }
+          ],
+          "alternateContentIds": []
+        }
+      }
+    }
+  ],
+  "x-invalidExamples": [
+    {
+      "description": "Missing the required \"id\" field",
+      "instance": {
+        "version": 1,
+        "languagePackId": "ar",
+        "primarySkill": {
+          "id": "ar.print.text-vs-picture",
+          "version": 1
+        },
+        "construct": "print-awareness",
+        "prerequisiteSkillIds": [],
+        "datasetIds": [
+          "ar.dataset.l0.print-samples"
+        ],
+        "rubricId": "ar.rubric.print-awareness",
+        "rubricVersion": 1,
+        "responseMode": "adult-observed",
+        "itemCount": 10,
+        "featureRequirements": [
+          {
+            "feature": "target:text",
+            "minCount": 3
+          },
+          {
+            "feature": "target:picture",
+            "minCount": 3
+          }
+        ],
+        "hintPolicy": "no-answer-cues-before-response",
+        "allowedStimuli": [
+          "text"
+        ],
+        "items": [
+          {
+            "content": {
+              "id": "ar.print.page.market-trip",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.washing-car",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.sami-ball",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.maryam-draws",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.little-chick",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.my-school",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.yusuf-school",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.little-bird",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.apple-snack",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.train-ride",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.rainy-day",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.rain-plants",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.beach-day",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.fishing-boat",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.the-gift",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.polite-boy",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.the-river",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.layla-cat",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.little-ant",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-text",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:text"
+            ]
+          },
+          {
+            "content": {
+              "id": "ar.print.page.new-shoes",
+              "version": 1
+            },
+            "prompt": {
+              "id": "ar.prompt.print.find-picture",
+              "version": 1
+            },
+            "optionIds": [],
+            "correctOptionIds": [],
+            "stimulus": "text",
+            "featureTags": [
+              "target:picture"
+            ]
+          }
+        ],
+        "review": {
+          "status": "pending"
+        },
+        "authoring": {
+          "lifecycleStatus": "generated",
+          "createdAt": "2026-11-30T00:00:00.000Z",
+          "author": "ar-content-factory",
+          "composition": {
+            "sets": [
+              {
+                "setId": "A1",
+                "contentIds": [
+                  "ar.print.page.market-trip",
+                  "ar.print.page.washing-car",
+                  "ar.print.page.sami-ball",
+                  "ar.print.page.maryam-draws",
+                  "ar.print.page.little-chick",
+                  "ar.print.page.my-school",
+                  "ar.print.page.yusuf-school",
+                  "ar.print.page.little-bird",
+                  "ar.print.page.apple-snack",
+                  "ar.print.page.train-ride"
+                ]
+              },
+              {
+                "setId": "A2",
+                "contentIds": [
+                  "ar.print.page.rainy-day",
+                  "ar.print.page.rain-plants",
+                  "ar.print.page.beach-day",
+                  "ar.print.page.fishing-boat",
+                  "ar.print.page.the-gift",
+                  "ar.print.page.polite-boy",
+                  "ar.print.page.the-river",
+                  "ar.print.page.layla-cat",
+                  "ar.print.page.little-ant",
+                  "ar.print.page.new-shoes"
+                ]
+              }
+            ],
+            "alternateContentIds": []
+          }
+        }
+      }
+    },
+    {
+      "description": "Wrong root type",
+      "instance": []
+    }
+  ]
+}

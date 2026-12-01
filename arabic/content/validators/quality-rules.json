@@ -1,0 +1,137 @@
+{
+  "formatVersion": 1,
+  "corpusId": "ar-reading-corpus-draft-1",
+  "type": "quality-rules",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "status": "draft-pending-human-review",
+  "severities": [
+    "INFO",
+    "WARNING",
+    "ERROR",
+    "BLOCKER"
+  ],
+  "rules": [
+    {
+      "ruleId": "QUA-001",
+      "title": "Duplicate IDs",
+      "severity": "BLOCKER",
+      "appliesTo": [
+        "all"
+      ],
+      "check": "duplicate-ids"
+    },
+    {
+      "ruleId": "QUA-002",
+      "title": "Duplicate normalized text within a content kind and role",
+      "severity": "ERROR",
+      "appliesTo": [
+        "letters",
+        "syllables",
+        "words",
+        "phrases",
+        "sentences",
+        "stories"
+      ],
+      "check": "duplicate-text"
+    },
+    {
+      "ruleId": "QUA-003",
+      "title": "Near duplicates: same consonant skeleton with different vocalization (homographs to review)",
+      "severity": "INFO",
+      "appliesTo": [
+        "words"
+      ],
+      "check": "near-duplicate-words"
+    },
+    {
+      "ruleId": "QUA-004",
+      "title": "Near duplicates: sentences differing by a single word",
+      "severity": "WARNING",
+      "appliesTo": [
+        "sentences"
+      ],
+      "check": "near-duplicate-sentences"
+    },
+    {
+      "ruleId": "QUA-005",
+      "title": "Text is NFC without presentation forms or tatweel",
+      "severity": "BLOCKER",
+      "appliesTo": [
+        "all"
+      ],
+      "check": "nfc"
+    },
+    {
+      "ruleId": "QUA-006",
+      "title": "Vocalization is complete and phonologically analyzable",
+      "severity": "BLOCKER",
+      "appliesTo": [
+        "all"
+      ],
+      "check": "vocalization"
+    },
+    {
+      "ruleId": "QUA-007",
+      "title": "Answer text does not appear in its own question stem",
+      "severity": "WARNING",
+      "appliesTo": [
+        "questions"
+      ],
+      "check": "answer-in-stem"
+    },
+    {
+      "ruleId": "QUA-008",
+      "title": "Questions have at least two distractors",
+      "severity": "WARNING",
+      "appliesTo": [
+        "questions"
+      ],
+      "check": "distractor-count"
+    },
+    {
+      "ruleId": "QUA-009",
+      "title": "Required assessment and first review sets are complete",
+      "severity": "BLOCKER",
+      "appliesTo": [
+        "pools"
+      ],
+      "check": "required-sets"
+    },
+    {
+      "ruleId": "QUA-010",
+      "title": "Target practice, teaching and later review-cycle inventory",
+      "severity": "WARNING",
+      "appliesTo": [
+        "pools"
+      ],
+      "check": "target-sets"
+    },
+    {
+      "ruleId": "QUA-011",
+      "title": "Missing metadata: records violate their JSON schema",
+      "severity": "ERROR",
+      "appliesTo": [
+        "all"
+      ],
+      "check": "schema"
+    },
+    {
+      "ruleId": "QUA-012",
+      "title": "Human review is pending",
+      "severity": "INFO",
+      "appliesTo": [
+        "content"
+      ],
+      "check": "pending-review"
+    },
+    {
+      "ruleId": "QUA-013",
+      "title": "Vocabulary-only items without a skill are excluded from publication until assigned",
+      "severity": "INFO",
+      "appliesTo": [
+        "content"
+      ],
+      "check": "unassigned-items"
+    }
+  ]
+}

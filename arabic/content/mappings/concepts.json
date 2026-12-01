@@ -1,0 +1,802 @@
+{
+  "formatVersion": 1,
+  "corpusId": "ar-reading-corpus-draft-1",
+  "type": "language-agnostic-concepts",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "status": "draft-pending-human-review",
+  "concepts": [
+    {
+      "conceptId": "concept.closed-syllable",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sukun.closed"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.comprehension.listening",
+      "skillType": "listening-comprehension",
+      "construct": "listening-comprehension",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.comp.listening"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.comprehension.sentence-meaning",
+      "skillType": "comprehension",
+      "construct": "reading-comprehension",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.comp.sentence-meaning"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.comprehension.story-sequence",
+      "skillType": "comprehension",
+      "construct": "reading-comprehension",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.comp.story-sequence"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.comprehension.text-literal",
+      "skillType": "comprehension",
+      "construct": "reading-comprehension",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.comp.text-literal"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.comprehension.word-meaning",
+      "skillType": "comprehension",
+      "construct": "reading-comprehension",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.comp.word-meaning"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.connected.endings-in-context",
+      "skillType": "connected-text",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.connected.endings-in-context"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.connected.pause-vs-connected",
+      "skillType": "connected-text",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.connected.pause-vs-connected"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.connected.phrase-grouping",
+      "skillType": "connected-text",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.connected.phrase-grouping"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.connected.wasl-across-words",
+      "skillType": "connected-text",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.connected.wasl-across-words"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.diphthong",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sukun.diphthong"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.fluency.familiar",
+      "skillType": "fluency",
+      "construct": "fluency",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.fluency.familiar-passage"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.fluency.new",
+      "skillType": "fluency",
+      "construct": "fluency",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.fluency.new-passage"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.gemination.decoding",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.shadda.decode"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.gemination.recognition",
+      "skillType": "gemination",
+      "construct": "recognition",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.shadda.recognition"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.long-vowel",
+      "skillType": "vowel-length",
+      "construct": "sound-mapping",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.long.alif"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.long.waw"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.long.ya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.alif-madda",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.alif-madda"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.alif-maqsura",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.alif-maqsura"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamza-alif-above",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamza-alif-above"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamza-alif-below",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamza-alif-below"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamza-standalone",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamza-standalone"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamza-waw",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamza-waw"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamza-ya",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamza-ya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.hamzat-wasl",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.hamzat-wasl"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.lam-qamariyya",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.lam-qamariyya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.lam-shamsiyya",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.lam-shamsiyya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.ta-marbuta",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.ta-marbuta"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.tanwin-damm",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.tanwin-damm"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.tanwin-fath",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.tanwin-fath"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.orthography.tanwin-kasr",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.form.tanwin-kasr"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.print.book-orientation",
+      "skillType": "print-concept",
+      "construct": "print-awareness",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.print.book-orientation"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.print.directionality",
+      "skillType": "print-concept",
+      "construct": "print-awareness",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.print.line-direction"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.print.text-vs-picture",
+      "skillType": "print-concept",
+      "construct": "print-awareness",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.print.text-vs-picture"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.sentence.read-extended",
+      "skillType": "sentence-reading",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sentence.read-extended"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.sentence.read-nominal",
+      "skillType": "sentence-reading",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sentence.read-nominal"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.sentence.read-verbal",
+      "skillType": "sentence-reading",
+      "construct": "connected-reading",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sentence.read-verbal"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.short-vowel",
+      "skillType": "vowel-identity",
+      "construct": "sound-mapping",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.vowel.fatha-kasra"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.vowel.fatha-damma"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.vowel.kasra-damma"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.vowel.three-way"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.cv",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.cv"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.cvc",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.cvc"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.cvcc",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.cvcc"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.cvv",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.cvv"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.cvvc",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.cvvc"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.syllable.mixed",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.blend.mixed"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.symbol-sound.consonant",
+      "skillType": "symbol-sound-mapping",
+      "construct": "sound-mapping",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ba"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ta"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.tha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.jim"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.hha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.kha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.dal"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.dhal"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ra"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.zay"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.sin"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.shin"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.sad"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.dad"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.tta"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.zza"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ayn"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ghayn"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.fa"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.qaf"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.kaf"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.lam"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.mim"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.nun"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.waw"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.sound.ya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.symbol.recognition",
+      "skillType": "symbol-recognition",
+      "construct": "recognition",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.alif"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ba"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ta"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.tha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.jim"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.hha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.kha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.dal"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.dhal"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ra"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.zay"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.sin"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.shin"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.sad"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.dad"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.tta"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.zza"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ayn"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ghayn"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.fa"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.qaf"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.kaf"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.lam"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.mim"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.nun"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ha"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.waw"
+        },
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.recognize.ya"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word-decoding.closed",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.decode.word.closed"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word-decoding.long-vowel",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.decode.word.long-vowel"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word-decoding.mixed",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.decode.word.mixed"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word-decoding.open",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.decode.word.open"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word-decoding.shadda",
+      "skillType": "decoding",
+      "construct": "decoding",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.decode.word.shadda"
+        }
+      ]
+    },
+    {
+      "conceptId": "concept.word.sight-recognition",
+      "skillType": "word-recognition",
+      "construct": "recognition",
+      "languagePackSkills": [
+        {
+          "languagePackId": "ar",
+          "skillId": "ar.word.recognize-familiar"
+        }
+      ]
+    }
+  ]
+}

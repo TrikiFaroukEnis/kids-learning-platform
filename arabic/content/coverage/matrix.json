@@ -1,0 +1,2530 @@
+{
+  "formatVersion": 1,
+  "corpusId": "ar-reading-corpus-draft-1",
+  "type": "coverage-matrix",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "status": "draft-pending-human-review",
+  "levels": [
+    {
+      "level": 0,
+      "skillCount": 3,
+      "constructs": [
+        "print-awareness"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 317
+      }
+    },
+    {
+      "level": 1,
+      "skillCount": 28,
+      "constructs": [
+        "recognition"
+      ],
+      "distinctItemsByKind": {
+        "letter": 28,
+        "syllable": 0,
+        "word": 1771,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 2,
+      "skillCount": 27,
+      "constructs": [
+        "sound-mapping"
+      ],
+      "distinctItemsByKind": {
+        "letter": 27,
+        "syllable": 160,
+        "word": 1698,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 3,
+      "skillCount": 4,
+      "constructs": [
+        "sound-mapping"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 81,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 4,
+      "skillCount": 3,
+      "constructs": [
+        "sound-mapping"
+      ],
+      "distinctItemsByKind": {
+        "letter": 3,
+        "syllable": 158,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 5,
+      "skillCount": 2,
+      "constructs": [
+        "decoding"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 523,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 6,
+      "skillCount": 2,
+      "constructs": [
+        "recognition",
+        "decoding"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 358,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 7,
+      "skillCount": 6,
+      "constructs": [
+        "decoding"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 908,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 8,
+      "skillCount": 6,
+      "constructs": [
+        "recognition",
+        "decoding"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 1171,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 9,
+      "skillCount": 14,
+      "constructs": [
+        "decoding"
+      ],
+      "distinctItemsByKind": {
+        "letter": 8,
+        "syllable": 0,
+        "word": 3190,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 10,
+      "skillCount": 4,
+      "constructs": [
+        "connected-reading"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 0,
+        "phrase": 375,
+        "sentence": 0,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 11,
+      "skillCount": 3,
+      "constructs": [
+        "connected-reading"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 407,
+        "story": 0,
+        "question": 0,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 12,
+      "skillCount": 5,
+      "constructs": [
+        "reading-comprehension",
+        "listening-comprehension"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 0,
+        "question": 359,
+        "print-example": 0
+      }
+    },
+    {
+      "level": 13,
+      "skillCount": 2,
+      "constructs": [
+        "fluency"
+      ],
+      "distinctItemsByKind": {
+        "letter": 0,
+        "syllable": 0,
+        "word": 0,
+        "phrase": 0,
+        "sentence": 0,
+        "story": 42,
+        "question": 0,
+        "print-example": 0
+      }
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "ar.print.text-vs-picture",
+      "level": 0,
+      "construct": "print-awareness",
+      "eligibleDraftCount": 73,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.print.book-orientation",
+      "level": 0,
+      "construct": "print-awareness",
+      "eligibleDraftCount": 135,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 52,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.print.line-direction",
+      "level": 0,
+      "construct": "print-awareness",
+      "eligibleDraftCount": 109,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 26,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.alif",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 568,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 485,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.ba",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 360,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 277,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.ta",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 276,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 193,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.tha",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 67,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 14,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.jim",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 141,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 78,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.hha",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 190,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 107,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.kha",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 95,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 32,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.dal",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 206,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 123,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.dhal",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 73,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.ra",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 482,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 399,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.zay",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 96,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 13,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.sin",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 247,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 164,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.shin",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 104,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 51,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.sad",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 107,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 44,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.dad",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 80,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 17,
+      "shortfalls": [
+        "review-set-5-unavailable",
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.tta",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 138,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 55,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.zza",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 69,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 6,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.ayn",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 246,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 163,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.ghayn",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 73,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 10,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.fa",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 204,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 121,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.qaf",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 210,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 127,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.kaf",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 147,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 74,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.recognize.lam",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 344,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 261,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.mim",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 373,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 290,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.nun",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 298,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 215,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.ha",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 157,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 74,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.waw",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 207,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 124,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.recognize.ya",
+      "level": 1,
+      "construct": "recognition",
+      "eligibleDraftCount": 402,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 319,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.ba",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 192,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 109,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.ta",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 179,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 96,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.tha",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 59,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 6,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.jim",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 85,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 2,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.hha",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 105,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 22,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.kha",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 67,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 4,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.dal",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 104,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 21,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.dhal",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 53,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.ra",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 216,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 133,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.zay",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 67,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 4,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.sin",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 118,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 35,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.shin",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 71,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 8,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.sad",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 78,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 5,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.dad",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 55,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 2,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.tta",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 68,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 5,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.zza",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 55,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 2,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.ayn",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 135,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 52,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.ghayn",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 59,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 6,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.fa",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 111,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 28,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.qaf",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 118,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 35,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.kaf",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 75,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 2,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.lam",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 177,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 94,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.mim",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 234,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 151,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.nun",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 170,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 87,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.ha",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 84,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sound.waw",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 61,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 8,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sound.ya",
+      "level": 2,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 112,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 29,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.vowel.fatha-kasra",
+      "level": 3,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 54,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.vowel.fatha-damma",
+      "level": 3,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 54,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.vowel.kasra-damma",
+      "level": 3,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 54,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.vowel.three-way",
+      "level": 3,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 81,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 8,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.long.alif",
+      "level": 4,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 54,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.long.waw",
+      "level": 4,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 52,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.long.ya",
+      "level": 4,
+      "construct": "sound-mapping",
+      "eligibleDraftCount": 52,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sukun.closed",
+      "level": 5,
+      "construct": "decoding",
+      "eligibleDraftCount": 463,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 380,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sukun.diphthong",
+      "level": 5,
+      "construct": "decoding",
+      "eligibleDraftCount": 60,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 7,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.shadda.recognition",
+      "level": 6,
+      "construct": "recognition",
+      "eligibleDraftCount": 227,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 144,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.shadda.decode",
+      "level": 6,
+      "construct": "decoding",
+      "eligibleDraftCount": 131,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 48,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.blend.cv",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 81,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 8,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.blend.cvv",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 79,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 6,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.blend.cvc",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 365,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 282,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.blend.cvvc",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 225,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 142,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.blend.cvcc",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 158,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 75,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.blend.mixed",
+      "level": 7,
+      "construct": "decoding",
+      "eligibleDraftCount": 908,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 825,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.word.recognize-familiar",
+      "level": 8,
+      "construct": "recognition",
+      "eligibleDraftCount": 130,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 47,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.decode.word.open",
+      "level": 8,
+      "construct": "decoding",
+      "eligibleDraftCount": 202,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 119,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.decode.word.long-vowel",
+      "level": 8,
+      "construct": "decoding",
+      "eligibleDraftCount": 376,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 293,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.decode.word.closed",
+      "level": 8,
+      "construct": "decoding",
+      "eligibleDraftCount": 328,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 245,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.decode.word.shadda",
+      "level": 8,
+      "construct": "decoding",
+      "eligibleDraftCount": 103,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 20,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.decode.word.mixed",
+      "level": 8,
+      "construct": "decoding",
+      "eligibleDraftCount": 239,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 156,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.tanwin-damm",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 603,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 520,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.tanwin-kasr",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 543,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 460,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.tanwin-fath",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 552,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 469,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.ta-marbuta",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 221,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 138,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.hamza-alif-above",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 132,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 49,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.hamzat-wasl",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 155,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 72,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.lam-qamariyya",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 427,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 344,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.lam-shamsiyya",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 358,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 275,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.form.hamza-standalone",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 54,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 1,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.form.alif-maqsura",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 55,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 2,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.form.hamza-alif-below",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 52,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.form.hamza-ya",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 53,
+      "teaching": 4,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.form.alif-madda",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 45,
+      "teaching": 2,
+      "practice": 4,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "practice-below-target",
+        "teaching-below-target",
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.form.hamza-waw",
+      "level": 9,
+      "construct": "decoding",
+      "eligibleDraftCount": 44,
+      "teaching": 2,
+      "practice": 3,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "practice-below-target",
+        "teaching-below-target",
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.connected.pause-vs-connected",
+      "level": 10,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 113,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 40,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.connected.endings-in-context",
+      "level": 10,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 106,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 23,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.connected.wasl-across-words",
+      "level": 10,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 98,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 15,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.connected.phrase-grouping",
+      "level": 10,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 60,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 7,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sentence.read-nominal",
+      "level": 11,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 69,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 6,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.sentence.read-verbal",
+      "level": 11,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 276,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 193,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.sentence.read-extended",
+      "level": 11,
+      "construct": "connected-reading",
+      "eligibleDraftCount": 62,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 9,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.comp.word-meaning",
+      "level": 12,
+      "construct": "reading-comprehension",
+      "eligibleDraftCount": 53,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.comp.sentence-meaning",
+      "level": 12,
+      "construct": "reading-comprehension",
+      "eligibleDraftCount": 118,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "alternates": 35,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.comp.text-literal",
+      "level": 12,
+      "construct": "reading-comprehension",
+      "eligibleDraftCount": 72,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10,
+        10
+      ],
+      "alternates": 9,
+      "shortfalls": [
+        "review-set-4-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.comp.story-sequence",
+      "level": 12,
+      "construct": "reading-comprehension",
+      "eligibleDraftCount": 56,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 3,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.comp.listening",
+      "level": 12,
+      "construct": "listening-comprehension",
+      "eligibleDraftCount": 60,
+      "teaching": 3,
+      "practice": 10,
+      "assessmentSets": [
+        10,
+        10
+      ],
+      "reviewSets": [
+        10,
+        10
+      ],
+      "alternates": 7,
+      "shortfalls": [
+        "review-set-3-unavailable"
+      ]
+    },
+    {
+      "skillId": "ar.fluency.familiar-passage",
+      "level": 13,
+      "construct": "fluency",
+      "eligibleDraftCount": 28,
+      "teaching": 2,
+      "practice": 6,
+      "assessmentSets": [
+        1,
+        1
+      ],
+      "reviewSets": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "alternates": 13,
+      "shortfalls": []
+    },
+    {
+      "skillId": "ar.fluency.new-passage",
+      "level": 13,
+      "construct": "fluency",
+      "eligibleDraftCount": 14,
+      "teaching": 2,
+      "practice": 6,
+      "assessmentSets": [
+        1,
+        1
+      ],
+      "reviewSets": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "alternates": 0,
+      "shortfalls": [
+        "review-set-5-unavailable"
+      ]
+    }
+  ]
+}

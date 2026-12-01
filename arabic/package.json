@@ -1,0 +1,14 @@
+{
+  "name": "arabic-reading-v2-foundation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.js",
+    "import-v1": "node scripts/import-v1.js",
+    "publish-content": "node scripts/publish-content.js",
+    "build:corpus": "node tools/corpus/build.js",
+    "check:corpus": "node tools/corpus/build.js --check",
+    "report:corpus": "node tools/corpus/analytics.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  }
+}

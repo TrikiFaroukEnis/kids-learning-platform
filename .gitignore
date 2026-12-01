@@ -1,0 +1,22 @@
+.gradle/
+build
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+/bin/
+out
+/data
+target/
+.DS_Store
+
+dependency-check-*
+.scannerwork/
+libraries.txt
+.vscode/settings.json
+.vscode/launch.json
+/.vscode/mcp.json
+# Data extracts (supplier/company names, BOM data): keep local, never commit
+documentation/batch/*.csv

@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "corpusId": "ar-reading-corpus-draft-1",
+  "type": "teaching-rules",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "status": "draft-pending-human-review",
+  "count": 11,
+  "records": [
+    {"id":"ar.teach.model-guided-independent","version":1,"description":"Model, then guided practice with cues, then a distinct independent check."},
+    {"id":"ar.teach.no-answer-cue-before-response","version":1,"description":"No picture, highlight, replay or answer audio before the first independent response."},
+    {"id":"ar.teach.exact-form-only","version":1,"description":"Hamza carriers, ة and ى are distinct written forms; family matching is never silent normalization."},
+    {"id":"ar.teach.one-contrast-at-a-time","version":1,"description":"Introduce one contrast at a time and vary one feature per step."},
+    {"id":"ar.teach.fade-segmentation","version":1,"description":"Visible segmentation is guided support only and is faded before independent evidence."},
+    {"id":"ar.teach.pictures-after-response","version":1,"description":"Pictures are revealed after a decoding response, never as a cue."},
+    {"id":"ar.teach.real-word-contexts","version":1,"description":"Positional forms are taught in real words; no invented glyph shapes."},
+    {"id":"ar.teach.pausal-context-explicit","version":1,"description":"Pausal and connected forms are modelled in an explicit context."},
+    {"id":"ar.teach.permitted-function-words","version":1,"description":"Demonstratives with dagger alif are introduced as reviewed, permitted function-word surface forms."},
+    {"id":"ar.teach.read-aloud-is-listening","version":1,"description":"Read-aloud support measures listening comprehension only."},
+    {"id":"ar.teach.no-speed-criterion","version":1,"description":"Fluency practice uses rereading and modelling; no timers or words-per-minute goals."}
+  ]
+}

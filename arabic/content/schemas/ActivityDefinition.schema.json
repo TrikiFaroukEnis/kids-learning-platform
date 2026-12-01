@@ -1,0 +1,594 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arabic-reading.invalid/v2/content/schemas/ActivityDefinition.schema.json",
+  "title": "ActivityDefinition",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "primarySkillId",
+    "mode",
+    "review"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "primarySkillId": {
+      "$ref": "#/$defs/id"
+    },
+    "mode": {
+      "enum": [
+        "model",
+        "guided",
+        "independent",
+        "assessment",
+        "review"
+      ]
+    },
+    "contentKind": {
+      "type": "string"
+    },
+    "assessment": {
+      "$ref": "#/$defs/ref"
+    },
+    "review": {
+      "$ref": "#/$defs/definitionReview"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9.:_-]*$"
+    },
+    "ref": {
+      "type": "object",
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "idArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "nfcText": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "reviewDecision": {
+      "type": "object",
+      "required": [
+        "status",
+        "contentVersion"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction",
+            "not-applicable"
+          ]
+        },
+        "contentVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "definitionReview": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction"
+          ]
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "spelling",
+        "vocalization",
+        "grammar",
+        "ageSuitability",
+        "decodability",
+        "illustration",
+        "pronunciation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "spelling": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "vocalization": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "grammar": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "ageSuitability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "decodability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "illustration": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "pronunciation": {
+          "$ref": "#/$defs/reviewDecision"
+        }
+      }
+    },
+    "agnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skillType",
+        "construct",
+        "difficulty",
+        "contentType",
+        "assessmentType",
+        "prerequisites"
+      ],
+      "properties": {
+        "skillType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "construct": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difficulty": {
+          "type": "object",
+          "required": [
+            "tier",
+            "band",
+            "units"
+          ],
+          "properties": {
+            "tier": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 13
+            },
+            "band": {
+              "enum": [
+                "beginner",
+                "intermediate",
+                "advanced"
+              ]
+            },
+            "units": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "contentType": {
+          "enum": [
+            "symbol",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "passage",
+            "question",
+            "print-sample"
+          ]
+        },
+        "assessmentType": {
+          "enum": [
+            "selected-response",
+            "adult-observed",
+            "not-assessed"
+          ]
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^concept\\."
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "authoringCore": {
+      "type": "object",
+      "required": [
+        "lifecycleStatus",
+        "createdAt",
+        "contentHash",
+        "role",
+        "level",
+        "decodingRequirements",
+        "agnostic",
+        "requiredActions",
+        "audit"
+      ],
+      "properties": {
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "generated",
+            "reviewed",
+            "approved",
+            "published",
+            "deprecated"
+          ]
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "role": {
+          "enum": [
+            "stimulus",
+            "reading"
+          ]
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 13
+        },
+        "decodingRequirements": {
+          "$ref": "#/$defs/idArray"
+        },
+        "applicableReviewDimensions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "spelling",
+              "vocalization",
+              "grammar",
+              "ageSuitability",
+              "decodability",
+              "illustration",
+              "pronunciation"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "agnostic": {
+          "$ref": "#/$defs/agnostic"
+        },
+        "requiredActions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "audit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "action",
+              "actor",
+              "at"
+            ]
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "contentItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "kind",
+        "languagePackId",
+        "languagePackVersion",
+        "displayText",
+        "exactGraphemes",
+        "skillIds",
+        "datasetIds",
+        "theme",
+        "features",
+        "prerequisiteSkillIds",
+        "mediaIds",
+        "source",
+        "review",
+        "authoring"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "letter",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "story",
+            "question",
+            "print-example"
+          ]
+        },
+        "languagePackId": {
+          "const": "ar"
+        },
+        "languagePackVersion": {
+          "const": 1
+        },
+        "displayText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocalizedText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "pronunciationText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "exactGraphemes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "skillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "datasetIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "theme": {
+          "enum": [
+            "family",
+            "home",
+            "school",
+            "food",
+            "animals",
+            "nature",
+            "daily-life"
+          ]
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisiteSkillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "mediaIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "authorId",
+            "provenance"
+          ],
+          "properties": {
+            "authorId": {
+              "$ref": "#/$defs/id"
+            },
+            "provenance": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceRevision": {
+              "type": "string"
+            }
+          }
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "authoring": {
+          "$ref": "#/$defs/authoringCore"
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "required": [
+        "surface",
+        "start",
+        "end",
+        "ref"
+      ],
+      "properties": {
+        "surface": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "textAuthoring": {
+      "type": "object",
+      "required": [
+        "text",
+        "vocabularyIds",
+        "tokens",
+        "comprehensionHooks"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocabularyIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          },
+          "minItems": 1
+        },
+        "comprehensionHooks": {
+          "$ref": "#/$defs/idArray"
+        }
+      }
+    },
+    "assessmentItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content",
+        "prompt",
+        "optionIds",
+        "correctOptionIds",
+        "stimulus",
+        "featureTags"
+      ],
+      "properties": {
+        "content": {
+          "$ref": "#/$defs/ref"
+        },
+        "prompt": {
+          "$ref": "#/$defs/ref"
+        },
+        "optionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "correctOptionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "stimulus": {
+          "enum": [
+            "text",
+            "image",
+            "audio"
+          ]
+        },
+        "featureTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "ar.activity.print.text-vs-picture.model",
+      "version": 1,
+      "primarySkillId": "ar.print.text-vs-picture",
+      "mode": "model",
+      "contentKind": "print-example",
+      "review": {
+        "status": "pending"
+      },
+      "authoring": {
+        "lifecycleStatus": "generated",
+        "createdAt": "2026-11-30T00:00:00.000Z",
+        "author": "ar-content-factory"
+      }
+    }
+  ],
+  "x-invalidExamples": [
+    {
+      "description": "Missing the required \"id\" field",
+      "instance": {
+        "version": 1,
+        "primarySkillId": "ar.print.text-vs-picture",
+        "mode": "model",
+        "contentKind": "print-example",
+        "review": {
+          "status": "pending"
+        },
+        "authoring": {
+          "lifecycleStatus": "generated",
+          "createdAt": "2026-11-30T00:00:00.000Z",
+          "author": "ar-content-factory"
+        }
+      }
+    },
+    {
+      "description": "Wrong root type",
+      "instance": []
+    }
+  ]
+}

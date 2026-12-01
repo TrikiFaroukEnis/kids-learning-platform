@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003d30">
+  <meta name="description" content="لعبة الصور والكلمات العربية: طابق الصورة مع الكلمة.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>لعبة الصور والكلمات | BrightNest</title>
+</head>
+<body class="game-page">
+  <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="BrightNest، الصفحة الرئيسية">
+        <img class="brand-emblem" src="./assets/brand-emblem.png" alt="" width="400" height="400" decoding="async">
+        <span class="brand-mark">BrightNest <small>صور وكلمات</small></span>
+      </a>
+      <a class="previous-link" href="./index.html">مساحة المتعلم</a>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <div class="intro">
+      <p class="eyebrow">لعبة حرة</p>
+      <h1>لعبة الصور والكلمات</h1>
+      <p class="hint">لعبة حرة من مسودة غير مراجعة: لا تحفظ التقدم ولا تُثبت الإتقان. الصور رموز تعبيرية تعمل دون اتصال.</p>
+    </div>
+    <section id="game-setup" class="game-panel" aria-labelledby="game-setup-title">
+      <h2 id="game-setup-title">اختر طريقة اللعب</h2>
+      <label for="game-mode">نوع اللعبة</label>
+      <select id="game-mode">
+        <option value="picture-to-word">أرى صورة وأختار الكلمة</option>
+        <option value="word-to-picture">أقرأ كلمة وأختار الصورة</option>
+      </select>
+      <label for="game-category">المجموعة</label>
+      <select id="game-category">
+        <option value="">كل الصور</option>
+      </select>
+      <p id="game-word-count" class="hint"></p>
+      <button id="game-start" type="button">ابدأ اللعب</button>
+      <p id="game-setup-status" role="status"></p>
+    </section>
+    <section id="game-round" class="game-panel" aria-labelledby="game-question" hidden>
+      <p id="game-progress"></p>
+      <progress id="game-progress-bar" class="game-progress-bar" max="1" value="0" aria-hidden="true"></progress>
+      <p id="game-question" tabindex="-1" aria-describedby="game-progress"></p>
+      <div id="game-stimulus" class="game-stimulus"></div>
+      <div id="game-options" class="game-options" role="group" aria-labelledby="game-question"
+        aria-describedby="game-stimulus"></div>
+      <p id="game-feedback" class="game-feedback" role="status" aria-live="polite"></p>
+      <div class="game-actions">
+        <button id="game-listen" class="secondary" type="button" hidden>استمع إلى الكلمة</button>
+        <button id="game-next" type="button" hidden>الجولة التالية</button>
+        <button id="game-exit" class="secondary" type="button" aria-keyshortcuts="Escape">تغيير طريقة اللعب</button>
+      </div>
+      <p id="game-audio-status" class="hint" role="status" aria-live="polite"></p>
+    </section>
+    <section id="game-summary" class="game-panel" aria-labelledby="game-summary-title" hidden>
+      <h2 id="game-summary-title" tabindex="-1" aria-describedby="game-summary-text">أحسنت!</h2>
+      <p id="game-summary-text"></p>
+      <button id="game-again" type="button">العب مرة أخرى</button>
+      <button id="game-settings" class="secondary" type="button">تغيير طريقة اللعب</button>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>لعبة حرة من مسودة V2 المحلية؛ لا تُحفظ نتائج هذه اللعبة.</p>
+    <p><a href="./quick-preview.html">استكشاف الحروف والمقاطع</a> · <a href="./index.html">العودة إلى مساحة المتعلم</a></p>
+  </footer>
+  <script type="module" src="./src/games/picture-game-page.js"></script>
+</body>
+</html>

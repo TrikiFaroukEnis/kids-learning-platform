@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>V2 storage integration tests</title><link rel="stylesheet" href="../styles.css"></head>
+<body data-status="running">
+<pre id="results"></pre>
+<script>
+if (location.hostname === '127.0.0.1' && new URLSearchParams(location.search).has('automated')) {
+  const latch = document.createElement('img');
+  latch.hidden = true;
+  latch.alt = '';
+  latch.src = '/__test_wait__';
+  document.body.append(latch);
+}
+</script>
+<script type="module" src="./storage.browser.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Real corpus preview browser integration</title></head>
+<body data-status="running">
+<pre id="results"></pre>
+<script>
+const latch = document.createElement('img');
+latch.hidden = true;
+latch.alt = '';
+latch.src = '/__test_wait__';
+document.body.append(latch);
+function failStartup(message) {
+  document.getElementById('results').textContent += `FAIL browser startup: ${message}\n`;
+  document.body.dataset.status = 'failed';
+  fetch('/__test_done__', { method: 'POST' });
+}
+window.addEventListener('error', event => failStartup(event.error?.stack || event.message));
+window.addEventListener('unhandledrejection', event => failStartup(event.reason?.stack || String(event.reason)));
+</script>
+<script type="module" src="./corpus-flow.browser.js" onerror="failStartup('Test module could not load')"></script>
+</body>
+</html>

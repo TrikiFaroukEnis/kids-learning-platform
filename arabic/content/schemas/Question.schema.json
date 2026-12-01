@@ -1,0 +1,1066 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arabic-reading.invalid/v2/content/schemas/Question.schema.json",
+  "title": "Question",
+  "description": "Corpus Question record: an exact V2 runtime ContentItem plus content-factory metadata under \"authoring\" (excluded from content hashes and stripped by scripts/publish-content.js).",
+  "x-applicableReviewDimensions": {
+    "question": [
+      "spelling",
+      "vocalization",
+      "grammar",
+      "ageSuitability",
+      "decodability"
+    ]
+  },
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "#/$defs/contentItem"
+    },
+    {
+      "required": [
+        "question"
+      ],
+      "properties": {
+        "question": {
+          "type": "object",
+          "required": [
+            "type",
+            "source",
+            "sourceStart",
+            "sourceEnd",
+            "correctAnswerIds",
+            "acceptableText",
+            "distractorIds"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "word-meaning",
+                "sentence-meaning",
+                "literal",
+                "sequence"
+              ]
+            },
+            "source": {
+              "$ref": "#/$defs/ref"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "kind": {
+      "enum": [
+        "question"
+      ]
+    },
+    "authoring": {
+      "type": "object",
+      "required": [
+        "stem",
+        "questionType",
+        "construct",
+        "sourceRef",
+        "answers",
+        "distractors"
+      ],
+      "properties": {
+        "questionType": {
+          "enum": [
+            "word-meaning",
+            "sentence-meaning",
+            "character",
+            "location",
+            "object",
+            "time",
+            "sequence"
+          ]
+        },
+        "construct": {
+          "enum": [
+            "reading-comprehension",
+            "listening-comprehension"
+          ]
+        },
+        "sourceRef": {
+          "$ref": "#/$defs/ref"
+        },
+        "answers": {
+          "type": "array",
+          "minItems": 1
+        },
+        "distractors": {
+          "type": "array",
+          "minItems": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9][a-z0-9.:_-]*$"
+    },
+    "ref": {
+      "type": "object",
+      "required": [
+        "id",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "idArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "nfcText": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "reviewDecision": {
+      "type": "object",
+      "required": [
+        "status",
+        "contentVersion"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction",
+            "not-applicable"
+          ]
+        },
+        "contentVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "definitionReview": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "needs-correction"
+          ]
+        },
+        "reviewerId": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "spelling",
+        "vocalization",
+        "grammar",
+        "ageSuitability",
+        "decodability",
+        "illustration",
+        "pronunciation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "spelling": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "vocalization": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "grammar": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "ageSuitability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "decodability": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "illustration": {
+          "$ref": "#/$defs/reviewDecision"
+        },
+        "pronunciation": {
+          "$ref": "#/$defs/reviewDecision"
+        }
+      }
+    },
+    "agnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skillType",
+        "construct",
+        "difficulty",
+        "contentType",
+        "assessmentType",
+        "prerequisites"
+      ],
+      "properties": {
+        "skillType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "construct": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difficulty": {
+          "type": "object",
+          "required": [
+            "tier",
+            "band",
+            "units"
+          ],
+          "properties": {
+            "tier": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 13
+            },
+            "band": {
+              "enum": [
+                "beginner",
+                "intermediate",
+                "advanced"
+              ]
+            },
+            "units": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "contentType": {
+          "enum": [
+            "symbol",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "passage",
+            "question",
+            "print-sample"
+          ]
+        },
+        "assessmentType": {
+          "enum": [
+            "selected-response",
+            "adult-observed",
+            "not-assessed"
+          ]
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^concept\\."
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "authoringCore": {
+      "type": "object",
+      "required": [
+        "lifecycleStatus",
+        "createdAt",
+        "contentHash",
+        "role",
+        "level",
+        "decodingRequirements",
+        "agnostic",
+        "requiredActions",
+        "audit"
+      ],
+      "properties": {
+        "lifecycleStatus": {
+          "enum": [
+            "draft",
+            "generated",
+            "reviewed",
+            "approved",
+            "published",
+            "deprecated"
+          ]
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/hash"
+        },
+        "role": {
+          "enum": [
+            "stimulus",
+            "reading"
+          ]
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 13
+        },
+        "decodingRequirements": {
+          "$ref": "#/$defs/idArray"
+        },
+        "applicableReviewDimensions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "spelling",
+              "vocalization",
+              "grammar",
+              "ageSuitability",
+              "decodability",
+              "illustration",
+              "pronunciation"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "agnostic": {
+          "$ref": "#/$defs/agnostic"
+        },
+        "requiredActions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "audit": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "action",
+              "actor",
+              "at"
+            ]
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "contentItem": {
+      "type": "object",
+      "required": [
+        "id",
+        "version",
+        "kind",
+        "languagePackId",
+        "languagePackVersion",
+        "displayText",
+        "exactGraphemes",
+        "skillIds",
+        "datasetIds",
+        "theme",
+        "features",
+        "prerequisiteSkillIds",
+        "mediaIds",
+        "source",
+        "review",
+        "authoring"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "letter",
+            "syllable",
+            "word",
+            "phrase",
+            "sentence",
+            "story",
+            "question",
+            "print-example"
+          ]
+        },
+        "languagePackId": {
+          "const": "ar"
+        },
+        "languagePackVersion": {
+          "const": 1
+        },
+        "displayText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocalizedText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "pronunciationText": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "exactGraphemes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "skillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "datasetIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "theme": {
+          "enum": [
+            "family",
+            "home",
+            "school",
+            "food",
+            "animals",
+            "nature",
+            "daily-life"
+          ]
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisiteSkillIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "mediaIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "authorId",
+            "provenance"
+          ],
+          "properties": {
+            "authorId": {
+              "$ref": "#/$defs/id"
+            },
+            "provenance": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sourceRevision": {
+              "type": "string"
+            }
+          }
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "authoring": {
+          "$ref": "#/$defs/authoringCore"
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "required": [
+        "surface",
+        "start",
+        "end",
+        "ref"
+      ],
+      "properties": {
+        "surface": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "textAuthoring": {
+      "type": "object",
+      "required": [
+        "text",
+        "vocabularyIds",
+        "tokens",
+        "comprehensionHooks"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/nfcText"
+        },
+        "vocabularyIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          },
+          "minItems": 1
+        },
+        "comprehensionHooks": {
+          "$ref": "#/$defs/idArray"
+        }
+      }
+    },
+    "assessmentItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content",
+        "prompt",
+        "optionIds",
+        "correctOptionIds",
+        "stimulus",
+        "featureTags"
+      ],
+      "properties": {
+        "content": {
+          "$ref": "#/$defs/ref"
+        },
+        "prompt": {
+          "$ref": "#/$defs/ref"
+        },
+        "optionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "correctOptionIds": {
+          "$ref": "#/$defs/idArray"
+        },
+        "stimulus": {
+          "enum": [
+            "text",
+            "image",
+            "audio"
+          ]
+        },
+        "featureTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "ar.question.sentence.nominal.001",
+      "version": 1,
+      "kind": "question",
+      "languagePackId": "ar",
+      "languagePackVersion": 1,
+      "displayText": "كَيْفَ الْبَيْتُ؟",
+      "exactGraphemes": [
+        "كَ",
+        "يْ",
+        "فَ",
+        " ",
+        "ا",
+        "لْ",
+        "بَ",
+        "يْ",
+        "تُ",
+        "؟"
+      ],
+      "vocalizedText": "كَيْفَ الْبَيْتُ؟",
+      "pronunciationText": "كَيْفَ الْبَيْتُ؟",
+      "skillIds": [
+        "ar.comp.sentence-meaning"
+      ],
+      "datasetIds": [
+        "ar.dataset.l12.questions",
+        "ar.dataset.questions"
+      ],
+      "theme": "daily-life",
+      "features": [
+        "article",
+        "connected-ending",
+        "connected-ending:vowel",
+        "construct:reading-comprehension",
+        "diphthong",
+        "diphthong-ay",
+        "lam-qamariyya",
+        "letter:ba",
+        "letter:fa",
+        "letter:kaf",
+        "letter:lam",
+        "letter:ta",
+        "letter:ya",
+        "multiword",
+        "pause-change",
+        "pause:drop-final-vowel",
+        "question:sentence-meaning",
+        "tokens:2",
+        "vowel-a",
+        "vowel-u",
+        "wasl-across"
+      ],
+      "prerequisiteSkillIds": [
+        "ar.connected.endings-in-context",
+        "ar.connected.pause-vs-connected",
+        "ar.connected.wasl-across-words",
+        "ar.form.lam-qamariyya",
+        "ar.sound.ba",
+        "ar.sound.fa",
+        "ar.sound.kaf",
+        "ar.sound.lam",
+        "ar.sound.ta",
+        "ar.sound.ya",
+        "ar.sukun.diphthong",
+        "ar.vowel.fatha-damma",
+        "ar.vowel.fatha-kasra"
+      ],
+      "mediaIds": [],
+      "source": {
+        "authorId": "ar-content-factory",
+        "provenance": "Authored candidate in tools/corpus/source; Arabic reading corpus draft 1."
+      },
+      "review": {
+        "spelling": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "vocalization": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "grammar": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "ageSuitability": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "decodability": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "illustration": {
+          "status": "pending",
+          "contentVersion": 1
+        },
+        "pronunciation": {
+          "status": "pending",
+          "contentVersion": 1
+        }
+      },
+      "question": {
+        "type": "sentence-meaning",
+        "source": {
+          "id": "ar.sentence.nominal.001",
+          "version": 1
+        },
+        "sourceStart": 6,
+        "sourceEnd": 10,
+        "correctAnswerIds": [
+          "ar.word.big"
+        ],
+        "acceptableText": [],
+        "distractorIds": [
+          "ar.word.small",
+          "ar.word.old"
+        ]
+      },
+      "authoring": {
+        "lifecycleStatus": "generated",
+        "createdAt": "2026-11-30T00:00:00.000Z",
+        "updatedAt": "2026-11-30T00:00:00.000Z",
+        "contentHash": "sha256:7d150a8ef5b29df4736c271635511e392d49e3edf7384329cda14c7a96205780",
+        "role": "reading",
+        "level": 10,
+        "decodingRequirements": [
+          "ar.connected.endings-in-context",
+          "ar.connected.pause-vs-connected",
+          "ar.connected.wasl-across-words",
+          "ar.form.lam-qamariyya",
+          "ar.sound.ba",
+          "ar.sound.fa",
+          "ar.sound.kaf",
+          "ar.sound.lam",
+          "ar.sound.ta",
+          "ar.sound.ya",
+          "ar.sukun.diphthong",
+          "ar.vowel.fatha-damma",
+          "ar.vowel.fatha-kasra"
+        ],
+        "agnostic": {
+          "skillType": "comprehension",
+          "construct": "reading-comprehension",
+          "difficulty": {
+            "tier": 10,
+            "band": "advanced",
+            "units": 2
+          },
+          "contentType": "question",
+          "assessmentType": "selected-response",
+          "prerequisites": [
+            "concept.connected.endings-in-context",
+            "concept.connected.pause-vs-connected",
+            "concept.connected.wasl-across-words",
+            "concept.diphthong",
+            "concept.orthography.lam-qamariyya",
+            "concept.short-vowel",
+            "concept.symbol-sound.consonant"
+          ]
+        },
+        "requiredActions": [
+          "complete-human-review"
+        ],
+        "audit": [
+          {
+            "action": "generated",
+            "actor": "ar-content-factory",
+            "at": "2026-11-30T00:00:00.000Z",
+            "generator": "tools/corpus/build.js"
+          }
+        ],
+        "text": "كَيْفَ الْبَيْتُ؟",
+        "vocabularyIds": [
+          "ar.word.home",
+          "ar.word.how"
+        ],
+        "tokens": [
+          {
+            "surface": "كَيْفَ",
+            "start": 0,
+            "end": 3,
+            "ref": {
+              "id": "ar.word.how",
+              "version": 1
+            }
+          },
+          {
+            "surface": "الْبَيْتُ",
+            "start": 4,
+            "end": 9,
+            "ref": {
+              "id": "ar.word.home",
+              "version": 1
+            }
+          }
+        ],
+        "connectedPronunciation": "/kaj.fal.bajt/",
+        "comprehensionHooks": [],
+        "stem": "كَيْفَ الْبَيْتُ؟",
+        "questionType": "sentence-meaning",
+        "construct": "reading-comprehension",
+        "group": "sentence",
+        "skillId": "ar.comp.sentence-meaning",
+        "sourceRef": {
+          "id": "ar.sentence.nominal.001",
+          "version": 1
+        },
+        "sourceSpan": [
+          6,
+          10
+        ],
+        "answers": [
+          "ar.word.big"
+        ],
+        "distractors": [
+          "ar.word.small",
+          "ar.word.old"
+        ],
+        "distractorRationale": "Same semantic class as the answer and not stated anywhere in the source (checked automatically)."
+      }
+    }
+  ],
+  "x-invalidExamples": [
+    {
+      "description": "Missing the required \"id\" field",
+      "instance": {
+        "version": 1,
+        "kind": "question",
+        "languagePackId": "ar",
+        "languagePackVersion": 1,
+        "displayText": "كَيْفَ الْبَيْتُ؟",
+        "exactGraphemes": [
+          "كَ",
+          "يْ",
+          "فَ",
+          " ",
+          "ا",
+          "لْ",
+          "بَ",
+          "يْ",
+          "تُ",
+          "؟"
+        ],
+        "vocalizedText": "كَيْفَ الْبَيْتُ؟",
+        "pronunciationText": "كَيْفَ الْبَيْتُ؟",
+        "skillIds": [
+          "ar.comp.sentence-meaning"
+        ],
+        "datasetIds": [
+          "ar.dataset.l12.questions",
+          "ar.dataset.questions"
+        ],
+        "theme": "daily-life",
+        "features": [
+          "article",
+          "connected-ending",
+          "connected-ending:vowel",
+          "construct:reading-comprehension",
+          "diphthong",
+          "diphthong-ay",
+          "lam-qamariyya",
+          "letter:ba",
+          "letter:fa",
+          "letter:kaf",
+          "letter:lam",
+          "letter:ta",
+          "letter:ya",
+          "multiword",
+          "pause-change",
+          "pause:drop-final-vowel",
+          "question:sentence-meaning",
+          "tokens:2",
+          "vowel-a",
+          "vowel-u",
+          "wasl-across"
+        ],
+        "prerequisiteSkillIds": [
+          "ar.connected.endings-in-context",
+          "ar.connected.pause-vs-connected",
+          "ar.connected.wasl-across-words",
+          "ar.form.lam-qamariyya",
+          "ar.sound.ba",
+          "ar.sound.fa",
+          "ar.sound.kaf",
+          "ar.sound.lam",
+          "ar.sound.ta",
+          "ar.sound.ya",
+          "ar.sukun.diphthong",
+          "ar.vowel.fatha-damma",
+          "ar.vowel.fatha-kasra"
+        ],
+        "mediaIds": [],
+        "source": {
+          "authorId": "ar-content-factory",
+          "provenance": "Authored candidate in tools/corpus/source; Arabic reading corpus draft 1."
+        },
+        "review": {
+          "spelling": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "vocalization": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "grammar": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "ageSuitability": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "decodability": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "illustration": {
+            "status": "pending",
+            "contentVersion": 1
+          },
+          "pronunciation": {
+            "status": "pending",
+            "contentVersion": 1
+          }
+        },
+        "question": {
+          "type": "sentence-meaning",
+          "source": {
+            "id": "ar.sentence.nominal.001",
+            "version": 1
+          },
+          "sourceStart": 6,
+          "sourceEnd": 10,
+          "correctAnswerIds": [
+            "ar.word.big"
+          ],
+          "acceptableText": [],
+          "distractorIds": [
+            "ar.word.small",
+            "ar.word.old"
+          ]
+        },
+        "authoring": {
+          "lifecycleStatus": "generated",
+          "createdAt": "2026-11-30T00:00:00.000Z",
+          "updatedAt": "2026-11-30T00:00:00.000Z",
+          "contentHash": "sha256:7d150a8ef5b29df4736c271635511e392d49e3edf7384329cda14c7a96205780",
+          "role": "reading",
+          "level": 10,
+          "decodingRequirements": [
+            "ar.connected.endings-in-context",
+            "ar.connected.pause-vs-connected",
+            "ar.connected.wasl-across-words",
+            "ar.form.lam-qamariyya",
+            "ar.sound.ba",
+            "ar.sound.fa",
+            "ar.sound.kaf",
+            "ar.sound.lam",
+            "ar.sound.ta",
+            "ar.sound.ya",
+            "ar.sukun.diphthong",
+            "ar.vowel.fatha-damma",
+            "ar.vowel.fatha-kasra"
+          ],
+          "agnostic": {
+            "skillType": "comprehension",
+            "construct": "reading-comprehension",
+            "difficulty": {
+              "tier": 10,
+              "band": "advanced",
+              "units": 2
+            },
+            "contentType": "question",
+            "assessmentType": "selected-response",
+            "prerequisites": [
+              "concept.connected.endings-in-context",
+              "concept.connected.pause-vs-connected",
+              "concept.connected.wasl-across-words",
+              "concept.diphthong",
+              "concept.orthography.lam-qamariyya",
+              "concept.short-vowel",
+              "concept.symbol-sound.consonant"
+            ]
+          },
+          "requiredActions": [
+            "complete-human-review"
+          ],
+          "audit": [
+            {
+              "action": "generated",
+              "actor": "ar-content-factory",
+              "at": "2026-11-30T00:00:00.000Z",
+              "generator": "tools/corpus/build.js"
+            }
+          ],
+          "text": "كَيْفَ الْبَيْتُ؟",
+          "vocabularyIds": [
+            "ar.word.home",
+            "ar.word.how"
+          ],
+          "tokens": [
+            {
+              "surface": "كَيْفَ",
+              "start": 0,
+              "end": 3,
+              "ref": {
+                "id": "ar.word.how",
+                "version": 1
+              }
+            },
+            {
+              "surface": "الْبَيْتُ",
+              "start": 4,
+              "end": 9,
+              "ref": {
+                "id": "ar.word.home",
+                "version": 1
+              }
+            }
+          ],
+          "connectedPronunciation": "/kaj.fal.bajt/",
+          "comprehensionHooks": [],
+          "stem": "كَيْفَ الْبَيْتُ؟",
+          "questionType": "sentence-meaning",
+          "construct": "reading-comprehension",
+          "group": "sentence",
+          "skillId": "ar.comp.sentence-meaning",
+          "sourceRef": {
+            "id": "ar.sentence.nominal.001",
+            "version": 1
+          },
+          "sourceSpan": [
+            6,
+            10
+          ],
+          "answers": [
+            "ar.word.big"
+          ],
+          "distractors": [
+            "ar.word.small",
+            "ar.word.old"
+          ],
+          "distractorRationale": "Same semantic class as the answer and not stated anywhere in the source (checked automatically)."
+        }
+      }
+    },
+    {
+      "description": "Wrong root type",
+      "instance": []
+    }
+  ]
+}

@@ -6,13 +6,20 @@
 
 <title>BrightNest</title>
 
+<link rel="icon" type="image/png" href="./assets/favicon.png">
+<link rel="apple-touch-icon" href="./assets/favicon.png">
+
 <style>
 
 :root {
-    --primary: #2563eb;
+    --primary: #155f57;
     --secondary: #f59e0b;
     --bg: #f8fafc;
     --text: #1e293b;
+    --loader-green: #003d30;
+    --loader-gold: #e5a51b;
+    --loader-bg: #fafcfa;
+    --loader-track: #e5ebe7;
 }
 
 * {
@@ -38,9 +45,14 @@ body {
 }
 
 .logo {
-    font-size: 4rem;
-    font-weight: bold;
-    color: var(--primary);
+    display: block;
+    width: min(420px, 82vw);
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .tagline {
@@ -86,15 +98,132 @@ body {
     color: #94a3b8;
 }
 
+/* Loading screen */
+
+.loader-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--loader-bg);
+    transition: opacity 400ms ease;
+}
+
+.loader-overlay[hidden] {
+    display: none;
+}
+
+.loader-overlay.is-leaving {
+    opacity: 0;
+}
+
+.loader-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    text-align: center;
+    animation: loader-appear 1s ease;
+}
+
+.loader-logo {
+    width: 280px;
+    max-width: 85%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 45px;
+    animation: loader-logo-reveal 1.2s ease;
+}
+
+.loader-text {
+    color: var(--loader-green);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.loader-track {
+    width: 230px;
+    max-width: 100%;
+    height: 4px;
+    background: var(--loader-track);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.loader-track-bar {
+    height: 100%;
+    width: 40%;
+    background: var(--loader-gold);
+    border-radius: 20px;
+    animation: loader-slide 2s ease-in-out infinite;
+}
+
+.loader-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--loader-gold);
+    border-radius: 50%;
+    margin: 22px auto 0;
+    animation: loader-pulse 1.4s infinite;
+}
+
+@keyframes loader-slide {
+    0% { transform: translateX(-110%); }
+    100% { transform: translateX(260%); }
+}
+
+@keyframes loader-pulse {
+    0%, 100% { opacity: .35; transform: scale(.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes loader-appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes loader-logo-reveal {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+    .loader-logo { width: 240px; }
+    .loader-container { padding: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
 </style>
 
 </head>
 <body>
 
+<div id="loader" class="loader-overlay" role="status" aria-live="polite">
+    <div class="loader-container">
+        <img class="loader-logo" src="./assets/brand-logo.png" alt="BrightNest" width="840" height="220" decoding="async">
+        <p class="loader-text">Chargement…</p>
+        <div class="loader-track" aria-hidden="true">
+            <div class="loader-track-bar"></div>
+        </div>
+        <div class="loader-dot" aria-hidden="true"></div>
+    </div>
+</div>
+
 <section class="hero">
 
     <div class="logo">
-        BrightNest
+        <img src="./assets/brand-logo.png" alt="BrightNest" width="840" height="220" decoding="async">
     </div>
 
     <div class="tagline">
@@ -122,6 +251,32 @@ body {
     </div>
 
 </section>
+
+<script>
+(function () {
+    var loader = document.getElementById('loader');
+    if (!loader) return;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var minimum = reduceMotion ? 250 : 1200;
+    var started = Date.now();
+    var dismissed = false;
+
+    function dismiss() {
+        if (dismissed) return;
+        dismissed = true;
+        var wait = Math.max(0, minimum - (Date.now() - started));
+        setTimeout(function () {
+            loader.classList.add('is-leaving');
+            setTimeout(function () { loader.hidden = true; }, reduceMotion ? 0 : 400);
+        }, wait);
+    }
+
+    // Safety net: the loader must never keep the home page inaccessible.
+    setTimeout(dismiss, 5000);
+    if (document.readyState === 'complete') dismiss();
+    else window.addEventListener('load', dismiss, { once: true });
+})();
+</script>
 
 </body>
 </html>
