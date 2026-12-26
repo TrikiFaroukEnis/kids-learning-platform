@@ -1,0 +1,122 @@
+[
+  {
+    "id": "greeting",
+    "speakers": ["👧", "👦"],
+    "text": {
+      "fr": {"lines": ["Bonjour ! Comment tu t’appelles ?", "Je ___ Adam. Et toi ?", "Moi, c’est Layla."], "answer": "m’appelle", "distractors": ["mange", "dors"]},
+      "en": {"lines": ["Hello! Who are you?", "My ___ is Adam. And you?", "I am Layla."], "answer": "name", "distractors": ["cat", "book"]},
+      "ar": {"lines": ["مَرْحَبًا! مَا اسْمُكَ؟", "___ آدَمُ. وَأَنْتِ؟", "أَنَا لَيْلَى."], "answer": "اِسْمِي", "distractors": ["بَيْتِي", "قَلَمِي"]},
+      "es": {"lines": ["¡Hola! ¿Cómo te llamas?", "Me ___ Adán. ¿Y tú?", "Yo soy Layla."], "answer": "llamo", "distractors": ["como", "lavo"]}
+    }
+  },
+  {
+    "id": "how-are-you",
+    "speakers": ["👦", "👧"],
+    "text": {
+      "fr": {"lines": ["Salut Sami ! Comment ça va ?", "Ça va très ___, merci !", "Super ! Moi aussi."], "answer": "bien", "distractors": ["vert", "loin"]},
+      "en": {"lines": ["Hi Sami! How are you?", "I am very ___, thank you!", "Great! Me too."], "answer": "well", "distractors": ["blue", "under"]},
+      "ar": {"lines": ["أَهْلًا يَا سَامِي! كَيْفَ حَالُكَ؟", "أَنَا ___، شُكْرًا!", "رَائِعٌ! وَأَنَا أَيْضًا."], "answer": "بِخَيْرٍ", "distractors": ["تُفَّاحَةٌ", "تَحْتَ"]},
+      "es": {"lines": ["¡Hola, Sami! ¿Qué tal?", "Estoy muy ___, ¡gracias!", "¡Genial! Yo también."], "answer": "bien", "distractors": ["verde", "lejos"]}
+    }
+  },
+  {
+    "id": "snack",
+    "speakers": ["🧒", "👩"],
+    "text": {
+      "fr": {"lines": ["Maman, j’ai faim !", "Voici une ___. Bon appétit !", "Miam ! Merci maman !"], "answer": "banane", "distractors": ["chaise", "voiture"]},
+      "en": {"lines": ["Mum, I am hungry!", "Here is a ___. Enjoy!", "Yum! Thank you, Mum!"], "answer": "banana", "distractors": ["chair", "car"]},
+      "ar": {"lines": ["أُمِّي، أَنَا جَائِعٌ!", "خُذْ ___ يَا حَبِيبِي.", "شُكْرًا يَا أُمِّي!"], "answer": "مَوْزَةً", "distractors": ["كُرْسِيًّا", "سَيَّارَةً"]},
+      "es": {"lines": ["Mamá, ¡tengo hambre!", "Aquí tienes un ___. ¡Que aproveche!", "¡Mmm! ¡Gracias, mamá!"], "answer": "plátano", "distractors": ["zapato", "coche"]}
+    }
+  },
+  {
+    "id": "ball",
+    "speakers": ["👦", "👧"],
+    "text": {
+      "fr": {"lines": ["Tu veux jouer au ___ ?", "Oui ! Je lance, tu attrapes.", "D’accord, c’est parti !"], "answer": "ballon", "distractors": ["lit", "lait"]},
+      "en": {"lines": ["Do you want to play with the ___?", "Yes! I throw, you catch.", "Okay, let’s go!"], "answer": "ball", "distractors": ["bed", "milk"]},
+      "ar": {"lines": ["هَيَّا نَلْعَبُ ___!", "نَعَمْ! أَنَا أَرْمِي وَأَنْتَ تَلْتَقِطُ.", "حَسَنًا، هَيَّا بِنَا!"], "answer": "بِالْكُرَةِ", "distractors": ["بِالْحَلِيبِ", "بِالسَّرِيرِ"]},
+      "es": {"lines": ["¿Quieres jugar con la ___?", "¡Sí! Yo lanzo y tú atrapas.", "¡Vale, vamos!"], "answer": "pelota", "distractors": ["cama", "leche"]}
+    }
+  },
+  {
+    "id": "rain",
+    "speakers": ["👨", "🧒"],
+    "text": {
+      "fr": {"lines": ["Regarde, il pleut !", "Prends ton ___ !", "Merci ! Je reste au sec."], "answer": "parapluie", "distractors": ["crayon", "gâteau"]},
+      "en": {"lines": ["Look, it is raining!", "Take your ___!", "Thanks! Now I stay dry."], "answer": "umbrella", "distractors": ["pencil", "cake"]},
+      "ar": {"lines": ["اُنْظُرْ، إِنَّهَا تُمْطِرُ!", "خُذِ ___!", "شُكْرًا! لَنْ أَبْتَلَّ."], "answer": "الْمِظَلَّةَ", "distractors": ["الْقَلَمَ", "الْكَعْكَةَ"]},
+      "es": {"lines": ["¡Mira, está lloviendo!", "¡Coge tu ___!", "¡Gracias! Así no me mojo."], "answer": "paraguas", "distractors": ["lápiz", "pastel"]}
+    }
+  },
+  {
+    "id": "bakery",
+    "speakers": ["🧒", "👩‍🍳"],
+    "text": {
+      "fr": {"lines": ["Bonjour, je voudrais du pain, s’il vous plaît.", "Voilà ! Ça fait deux ___.", "Merci, au revoir !"], "answer": "euros", "distractors": ["chats", "nuages"]},
+      "en": {"lines": ["Hello, some bread, please.", "Here you are! That is two ___.", "Thank you, goodbye!"], "answer": "dollars", "distractors": ["cats", "clouds"]},
+      "ar": {"lines": ["صَبَاحَ الْخَيْرِ، أُرِيدُ خُبْزًا مِنْ فَضْلِكَ.", "تَفَضَّلْ! الثَّمَنُ ___.", "شُكْرًا، مَعَ السَّلَامَةِ!"], "answer": "دِرْهَمَانِ", "distractors": ["قِطَّتَانِ", "غَيْمَتَانِ"]},
+      "es": {"lines": ["Hola, quiero pan, por favor.", "¡Aquí tienes! Son dos ___.", "¡Gracias, adiós!"], "answer": "euros", "distractors": ["gatos", "nubes"]}
+    }
+  },
+  {
+    "id": "pencil",
+    "speakers": ["👧", "👦"],
+    "text": {
+      "fr": {"lines": ["Je ne trouve pas mon ___.", "Tiens, je te prête le mien.", "Merci, tu es gentil !"], "answer": "crayon", "distractors": ["éléphant", "soleil"]},
+      "en": {"lines": ["I can’t find my ___.", "Here, you can use mine.", "Thank you, you are kind!"], "answer": "pencil", "distractors": ["elephant", "sun"]},
+      "ar": {"lines": ["لَا أَجِدُ ___.", "تَفَضَّلِي، خُذِي هٰذَا.", "شُكْرًا، أَنْتَ لَطِيفٌ!"], "answer": "قَلَمِي", "distractors": ["فِيلِي", "شَمْسِي"]},
+      "es": {"lines": ["No encuentro mi ___.", "Toma, te presto el mío.", "¡Gracias, eres muy amable!"], "answer": "lápiz", "distractors": ["elefante", "sol"]}
+    }
+  },
+  {
+    "id": "birthday",
+    "speakers": ["👦", "👧"],
+    "text": {
+      "fr": {"lines": ["Joyeux anniversaire, Nour !", "Merci ! Tu veux un morceau de ___ ?", "Oh oui, j’adore ça !"], "answer": "gâteau", "distractors": ["savon", "bois"]},
+      "en": {"lines": ["Happy birthday, Nour!", "Thank you! Do you want some ___?", "Oh yes, I love it!"], "answer": "cake", "distractors": ["soap", "wood"]},
+      "ar": {"lines": ["عِيدُ مِيلَادٍ سَعِيدٌ يَا نُورُ!", "شُكْرًا! هَلْ تُرِيدُ قِطْعَةً مِنَ ___؟", "نَعَمْ، أُحِبُّهَا كَثِيرًا!"], "answer": "الْكَعْكَةِ", "distractors": ["الصَّابُونِ", "الْخَشَبِ"]},
+      "es": {"lines": ["¡Feliz cumpleaños, Nur!", "¡Gracias! ¿Quieres un trozo de ___?", "¡Sí, me encanta!"], "answer": "pastel", "distractors": ["jabón", "madera"]}
+    }
+  },
+  {
+    "id": "ouch",
+    "speakers": ["🧒", "👨"],
+    "text": {
+      "fr": {"lines": ["Aïe ! J’ai mal à la ___.", "Montre-moi… Ce n’est rien, je vais te soigner.", "Merci papa !"], "answer": "main", "distractors": ["table", "pomme"]},
+      "en": {"lines": ["Ouch! My ___ hurts.", "Let me see… It is okay, I will help you.", "Thank you, Dad!"], "answer": "hand", "distractors": ["table", "apple"]},
+      "ar": {"lines": ["آهْ! ___ تُؤْلِمُنِي.", "دَعْنِي أَرَى… لَا بَأْسَ، سَأُسَاعِدُكَ.", "شُكْرًا يَا أَبِي!"], "answer": "يَدِي", "distractors": ["طَاوِلَتِي", "تُفَّاحَتِي"]},
+      "es": {"lines": ["¡Ay! Me duele la ___.", "A ver… No es nada, te voy a curar.", "¡Gracias, papá!"], "answer": "mano", "distractors": ["mesa", "manzana"]}
+    }
+  },
+  {
+    "id": "dog",
+    "speakers": ["👧", "👦"],
+    "text": {
+      "fr": {"lines": ["C’est ton chien ?", "Oui ! Il aime courir dans le ___.", "Il est trop mignon !"], "answer": "jardin", "distractors": ["frigo", "livre"]},
+      "en": {"lines": ["Is that your dog?", "Yes! He likes to run in the ___.", "He is so cute!"], "answer": "park", "distractors": ["fridge", "book"]},
+      "ar": {"lines": ["هَلْ هٰذَا كَلْبُكَ؟", "نَعَمْ! يُحِبُّ الْجَرْيَ فِي ___.", "إِنَّهُ لَطِيفٌ جِدًّا!"], "answer": "الْحَدِيقَةِ", "distractors": ["الثَّلَّاجَةِ", "الْكِتَابِ"]},
+      "es": {"lines": ["¿Es tu perro?", "¡Sí! Le gusta correr en el ___.", "¡Es muy bonito!"], "answer": "parque", "distractors": ["frigorífico", "libro"]}
+    }
+  },
+  {
+    "id": "bedtime",
+    "speakers": ["👩", "🧒"],
+    "text": {
+      "fr": {"lines": ["Il est tard, au lit !", "Tu me lis une ___ ?", "D’accord, une petite. Bonne nuit !"], "answer": "histoire", "distractors": ["fourchette", "chaussure"]},
+      "en": {"lines": ["It is late, time for bed!", "Can you read me a ___?", "Okay, a short one. Good night!"], "answer": "story", "distractors": ["fork", "shoe"]},
+      "ar": {"lines": ["تَأَخَّرَ الْوَقْتُ، هَيَّا إِلَى النَّوْمِ!", "هَلْ تَقْرَئِينَ لِي ___؟", "حَسَنًا، وَاحِدَةً قَصِيرَةً. تُصْبِحُ عَلَى خَيْرٍ!"], "answer": "قِصَّةً", "distractors": ["شَوْكَةً", "حِذَاءً"]},
+      "es": {"lines": ["Es tarde, ¡a la cama!", "¿Me lees un ___?", "Vale, uno corto. ¡Buenas noches!"], "answer": "cuento", "distractors": ["tenedor", "zapato"]}
+    }
+  },
+  {
+    "id": "kite",
+    "speakers": ["👦", "👴"],
+    "text": {
+      "fr": {"lines": ["Tu peux m’aider ? Mon ___ est coincé dans l’arbre.", "Attends, je prends une échelle.", "Merci, tu es mon héros !"], "answer": "cerf-volant", "distractors": ["poisson", "lit"]},
+      "en": {"lines": ["Can you help me? My ___ is stuck in the tree.", "Wait, I will get a ladder.", "Thank you, you are my hero!"], "answer": "kite", "distractors": ["fish", "bed"]},
+      "ar": {"lines": ["هَلْ تُسَاعِدُنِي؟ ___ عَالِقَةٌ فِي الشَّجَرَةِ.", "اِنْتَظِرْ، سَأُحْضِرُ سُلَّمًا.", "شُكْرًا، أَنْتَ بَطَلِي!"], "answer": "طَائِرَتِي الْوَرَقِيَّةُ", "distractors": ["سَمَكَتِي", "دُمْيَتِي"]},
+      "es": {"lines": ["¿Me ayudas? Mi ___ está atrapada en el árbol.", "Espera, voy a buscar una escalera.", "¡Gracias, eres mi héroe!"], "answer": "cometa", "distractors": ["sopa", "cuchara"]}
+    }
+  }
+]

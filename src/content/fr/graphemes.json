@@ -1,0 +1,14 @@
+[
+ { "id": "ou", "text": "ou", "speech": "ou", "example": { "text": "le loup", "emoji": "🐺" } },
+ { "id": "on", "text": "on", "speech": "on", "example": { "text": "le ballon", "emoji": "⚽" } },
+ { "id": "an", "text": "an / en", "speech": "an", "example": { "text": "l'éléphant", "emoji": "🐘" } },
+ { "id": "in", "text": "in / ain", "speech": "hein", "example": { "text": "le lapin", "emoji": "🐇" } },
+ { "id": "oi", "text": "oi", "speech": "oie", "example": { "text": "l'étoile", "emoji": "⭐" } },
+ { "id": "au", "text": "au / eau", "speech": "eau", "example": { "text": "le bateau", "emoji": "⛵" } },
+ { "id": "eu", "text": "eu", "speech": "eux", "example": { "text": "le feu", "emoji": "🔥" } },
+ { "id": "ai", "text": "ai / ei", "speech": "haie", "example": { "text": "le lait", "emoji": "🥛" } },
+ { "id": "ch", "text": "ch", "speech": "che", "example": { "text": "le chat", "emoji": "🐱" } },
+ { "id": "gn", "text": "gn", "speech": "gne", "example": { "text": "la montagne", "emoji": "⛰️" } },
+ { "id": "qu", "text": "qu", "speech": "que", "example": { "text": "le requin", "emoji": "🦈" } },
+ { "id": "ph", "text": "ph", "speech": "fe", "example": { "text": "le dauphin", "emoji": "🐬" } }
+]

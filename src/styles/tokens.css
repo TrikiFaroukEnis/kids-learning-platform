@@ -1,0 +1,157 @@
+/* BrightNest design tokens — single source of the brand palette.
+   Values come from the original BrightNest pages (legacy/home, legacy/arabic-v2/styles.css):
+   professional and sober; green for actions, gold only as an accent. */
+:root {
+  /* Brand */
+  --bn-green: #155f57;
+  --bn-green-deep: #003d30;
+  --bn-green-tint: #e8f5ed;
+  --bn-gold: #e5a51b;
+  --bn-gold-light: #f59e0b;
+  --bn-gold-dark: #b98314;
+  --bn-gold-tint: #fff3da;
+
+  /* Neutrals */
+  --bn-bg: #f0f7f3;
+  --bn-paper: #fffefa;
+  --bn-ink: #153d3a;
+  --bn-muted: #45635e;
+  --bn-line: #c9ddd5;
+  --bn-line-soft: #e5ebe7;
+  --bn-on-accent: #ffffff;
+  --bn-field: #ffffff;
+  --bn-loader-bg: #fafcfa;
+
+  /* States */
+  --bn-focus: #bc6b18;
+  --bn-success: #2f9e44;
+  --bn-success-tint: #e6f6ea;
+  --bn-danger: #8c2525;
+  --bn-danger-tint: #fff0ef;
+  --bn-notice-tint: #fff4e8;
+
+  /* Shape */
+  --bn-radius: 1rem;
+  --bn-radius-control: 0.7rem;
+  --bn-shadow: 0 1px 2px rgba(21, 61, 58, 0.08), 0 4px 14px rgba(21, 61, 58, 0.06);
+  --bn-shadow-raised: 0 2px 4px rgba(21, 61, 58, 0.1), 0 8px 24px rgba(21, 61, 58, 0.08);
+
+  /* Type */
+  --bn-font: system-ui, 'Segoe UI', Tahoma, sans-serif;
+  --bn-font-ar: 'Noto Naskh Arabic', 'Segoe UI', Tahoma, 'Geeza Pro', 'Arial', sans-serif;
+
+  /* Story scenes (src/ui/StoryScene.tsx): soft picture-book tones */
+  --bn-scene-sky: #d9eef3;
+  --bn-scene-sky-warm: #fbe8c8;
+  --bn-scene-sky-night: #2c4260;
+  --bn-scene-cloud: #ffffff;
+  --bn-scene-sun: #f5c44c;
+  --bn-scene-star: #f8e5a6;
+  --bn-scene-hill: #b7d9ab;
+  --bn-scene-grass: #d3ebc6;
+  --bn-scene-leaf: #93c58b;
+  --bn-scene-flower: #eea9b6;
+  --bn-scene-wheat: #efdb9f;
+  --bn-scene-night-hill: #2f514b;
+  --bn-scene-night-grass: #3e6458;
+  --bn-scene-sand: #f5e2b8;
+  --bn-scene-dune: #e9cb92;
+  --bn-scene-sea: #a2d2e2;
+  --bn-scene-foam: #e8f6f9;
+  --bn-scene-path: #efe5cb;
+  --bn-scene-pavement: #e9e5da;
+  --bn-scene-road: #c9cfcb;
+  --bn-scene-wall: #fbf3e4;
+  --bn-scene-wall-alt: #e8f3ed;
+  --bn-scene-wall-bed: #eee8f4;
+  --bn-scene-tile: #e2eef0;
+  --bn-scene-window: #e2f2f7;
+  --bn-scene-floor: #e7d4b3;
+  --bn-scene-rug: #eec9b8;
+  --bn-scene-wood: #c79a6c;
+  --bn-scene-wood-dark: #9a6e45;
+  --bn-scene-roof: #d99580;
+  --bn-scene-barn: #eab2a0;
+  --bn-scene-board: #2f6155;
+  --bn-scene-awning: #e9aa9d;
+  --bn-scene-awning-alt: #fffefa;
+
+  /* Geography maps (src/ui/GeoMap.tsx) */
+  --bn-geo-sea: #dcecf1;
+  --bn-geo-land: #e6e2d3;
+  --bn-geo-border: #fffefa;
+  --bn-geo-home: #f4d58d;
+  --bn-geo-AF: #f1c27d;
+  --bn-geo-EU: #b9c8ea;
+  --bn-geo-AS: #b8dcae;
+  --bn-geo-NA: #e9b3a4;
+  --bn-geo-SA: #d8c0e6;
+  --bn-geo-OC: #9fd6cc;
+  --bn-geo-AN: #ffffff;
+}
+
+/* World / card accents: muted borders of the original V2 activity cards. */
+.tone-green { --tone: #8ab8a7; }
+.tone-mint { --tone: #75a997; }
+.tone-blue { --tone: #7fa4c9; }
+.tone-sky { --tone: #8caec5; }
+.tone-gold { --tone: #c8a05a; }
+.tone-sand { --tone: #bda56f; }
+.tone-terracotta { --tone: #c49985; }
+.tone-lilac { --tone: #bb9ac5; }
+
+/* High contrast (parent setting), as in the V2 `data-contrast="high"` mode. */
+html[data-contrast='high'] {
+  --bn-green: #004039;
+  --bn-green-deep: #002a24;
+  --bn-green-tint: #ffffff;
+  --bn-gold: #8a5700;
+  --bn-gold-tint: #ffffff;
+  --bn-bg: #ffffff;
+  --bn-paper: #ffffff;
+  --bn-ink: #000000;
+  --bn-muted: #111111;
+  --bn-line: #333333;
+  --bn-line-soft: #666666;
+  --bn-shadow: none;
+  --bn-shadow-raised: none;
+
+  /* Story scenes: sober greys, the pictures keep their colours */
+  --bn-scene-sky: #ffffff;
+  --bn-scene-sky-warm: #ffffff;
+  --bn-scene-sky-night: #1a1a1a;
+  --bn-scene-cloud: #e6e6e6;
+  --bn-scene-sun: #bdbdbd;
+  --bn-scene-star: #ffffff;
+  --bn-scene-hill: #c8c8c8;
+  --bn-scene-grass: #e3e3e3;
+  --bn-scene-leaf: #9a9a9a;
+  --bn-scene-flower: #6f6f6f;
+  --bn-scene-wheat: #d6d6d6;
+  --bn-scene-night-hill: #3a3a3a;
+  --bn-scene-night-grass: #4d4d4d;
+  --bn-scene-sand: #ececec;
+  --bn-scene-dune: #d0d0d0;
+  --bn-scene-sea: #b5b5b5;
+  --bn-scene-foam: #ffffff;
+  --bn-scene-path: #f4f4f4;
+  --bn-scene-pavement: #ececec;
+  --bn-scene-road: #8c8c8c;
+  --bn-scene-wall: #ffffff;
+  --bn-scene-wall-alt: #f4f4f4;
+  --bn-scene-wall-bed: #f4f4f4;
+  --bn-scene-tile: #e3e3e3;
+  --bn-scene-window: #ffffff;
+  --bn-scene-floor: #cfcfcf;
+  --bn-scene-rug: #b8b8b8;
+  --bn-scene-wood: #7a7a7a;
+  --bn-scene-wood-dark: #4d4d4d;
+  --bn-scene-roof: #6b6b6b;
+  --bn-scene-barn: #d0d0d0;
+  --bn-scene-board: #333333;
+  --bn-scene-awning: #9a9a9a;
+  --bn-scene-awning-alt: #ffffff;
+}
+html[data-contrast='high'] .tone-green, html[data-contrast='high'] .tone-mint, html[data-contrast='high'] .tone-blue,
+html[data-contrast='high'] .tone-sky, html[data-contrast='high'] .tone-gold, html[data-contrast='high'] .tone-sand,
+html[data-contrast='high'] .tone-terracotta, html[data-contrast='high'] .tone-lilac { --tone: #000000; }

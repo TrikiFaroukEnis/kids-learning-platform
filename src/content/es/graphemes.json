@@ -1,0 +1,9 @@
+[
+ { "id": "ch", "text": "ch", "speech": "cha", "example": { "text": "el chocolate", "emoji": "🍫" } },
+ { "id": "ll", "text": "ll", "speech": "lla", "example": { "text": "la llave", "emoji": "🔑" } },
+ { "id": "rr", "text": "rr", "speech": "rra", "example": { "text": "el perro", "emoji": "🐕" } },
+ { "id": "qu", "text": "que / qui", "speech": "que", "example": { "text": "el queso", "emoji": "🧀" } },
+ { "id": "gu", "text": "gue / gui", "speech": "gui", "example": { "text": "la guitarra", "emoji": "🎸" } },
+ { "id": "ce", "text": "ce / ci", "speech": "ce", "example": { "text": "la cebra", "emoji": "🦓" } },
+ { "id": "ge", "text": "ge / gi", "speech": "gi", "example": { "text": "el girasol", "emoji": "🌻" } }
+]

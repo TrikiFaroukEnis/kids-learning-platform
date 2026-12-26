@@ -1,0 +1,14 @@
+[
+ { "id": "sh", "text": "sh", "speech": "shh", "example": { "text": "ship", "emoji": "🚢" } },
+ { "id": "ch", "text": "ch", "speech": "chuh", "example": { "text": "chick", "emoji": "🐤" } },
+ { "id": "th", "text": "th", "speech": "thuh", "example": { "text": "three", "emoji": "3️⃣" } },
+ { "id": "ck", "text": "ck", "speech": "kuh", "example": { "text": "duck", "emoji": "🦆" } },
+ { "id": "ee", "text": "ee", "speech": "ee", "example": { "text": "bee", "emoji": "🐝" } },
+ { "id": "oo", "text": "oo", "speech": "ooh", "example": { "text": "moon", "emoji": "🌙" } },
+ { "id": "ai", "text": "ai", "speech": "ay", "example": { "text": "rain", "emoji": "🌧️" } },
+ { "id": "oa", "text": "oa", "speech": "oh", "example": { "text": "boat", "emoji": "⛵" } },
+ { "id": "ar", "text": "ar", "speech": "are", "example": { "text": "car", "emoji": "🚗" } },
+ { "id": "or", "text": "or", "speech": "or", "example": { "text": "fork", "emoji": "🍴" } },
+ { "id": "ng", "text": "ng", "speech": "ing", "example": { "text": "ring", "emoji": "💍" } },
+ { "id": "qu", "text": "qu", "speech": "kwuh", "example": { "text": "queen", "emoji": "👸" } }
+]

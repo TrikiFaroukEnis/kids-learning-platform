@@ -1,0 +1,23 @@
+/* Story page illustrations (src/ui/StoryScene.tsx); colours come from the --bn-scene-* tokens. */
+.story-scene {
+  display: block;
+  flex-shrink: 0;
+  width: min(100%, 720px, calc(32vh * 1.6));
+  aspect-ratio: 160 / 100;
+  height: auto;
+  overflow: hidden;
+  background: var(--bn-scene-sky);
+  border: 1px solid var(--bn-line);
+  border-radius: var(--bn-radius);
+  box-shadow: var(--bn-shadow);
+  animation: scene-in 0.45s ease-out;
+}
+
+@keyframes scene-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-scene { animation: none; }
+}
