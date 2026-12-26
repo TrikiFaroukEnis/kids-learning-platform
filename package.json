@@ -1,0 +1,42 @@
+{
+  "name": "brightnest",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "description": "BrightNest — apprendre l'arabe, l'anglais, le français et l'espagnol en jouant (4-12 ans).",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run images && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check": "vitest run && npm run build",
+    "e2e": "playwright test",
+    "images": "node tools/sync-images.mjs",
+    "extract:concepts": "node tools/extract-concepts.mjs",
+    "build:words": "node tools/build-words.mjs",
+    "build:maps": "node tools/build-maps.mjs",
+    "build:stories": "node tools/build-stories.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@playwright/test": "^1.66.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@testing-library/preact": "^3.2.6",
+    "@types/node": "^26.6.12",
+    "d3-geo": "^3.1.2",
+    "i18n-iso-countries": "^7.14.0",
+    "jsdom": "^31.3.0",
+    "openmoji": "^17.0.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "world-atlas": "^2.0.2"
+  }
+}
