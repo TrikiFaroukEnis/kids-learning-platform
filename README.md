@@ -130,9 +130,3 @@ signale une voix standard et conseille une voix « Online (Natural) » d'Edge.
   pour chaque langue × tranche d'âge (4–5, 6–7, 8–10, 11–12) × parcours (lecture / oral).
   Les tests vérifient que chaque activité de chaque combinaison est jouable ;
   `.\bn.ps1 e2e` joue une leçon complète dans Edge.
-
-## Crédits
-
-Images : [OpenMoji](https://openmoji.org) — CC BY-SA 4.0. Lexique arabe vocalisé
-repris du corpus V2 ; traductions anglaises, françaises et espagnoles (`tools/lexicon/*.json`, `tools/build-stories.mjs`,
-`src/content/dialogues.json`) : revue humaine encore à faire.
